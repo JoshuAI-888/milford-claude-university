@@ -66,5 +66,81 @@
       "purpose": "Long-form exam simulation when the pool is expanded."
     }
   ],
-  "structure_note": "The certification structure is inspired by public third-party study-guide patterns, but question content is original and grounded in official Anthropic documentation."
+  "structure_note": "The certification structure is inspired by public third-party study-guide patterns, but question content is original and grounded in official Anthropic documentation.",
+  "topic_weighting": {
+    "milford-claude-business-practitioner": [
+      {
+        "topic": "claude-foundations",
+        "weight": 20
+      },
+      {
+        "topic": "prompt-engineering",
+        "weight": 20
+      },
+      {
+        "topic": "memory-context",
+        "weight": 15
+      },
+      {
+        "topic": "financial-services-agents",
+        "weight": 15
+      },
+      {
+        "topic": "governance-risk",
+        "weight": 30
+      }
+    ],
+    "milford-claude-financial-analyst-practitioner": [
+      {
+        "topic": "financial-services-agents",
+        "weight": 25
+      },
+      {
+        "topic": "investment-analyst-workflows",
+        "weight": 25
+      },
+      {
+        "topic": "quant-portfolio-analytics",
+        "weight": 20
+      },
+      {
+        "topic": "prompt-engineering",
+        "weight": 10
+      },
+      {
+        "topic": "governance-risk",
+        "weight": 20
+      }
+    ],
+    "milford-claude-architect-platform-lead": [
+      {
+        "topic": "managed-agents",
+        "weight": 20
+      },
+      {
+        "topic": "mcp-tools",
+        "weight": 20
+      },
+      {
+        "topic": "claude-code",
+        "weight": 20
+      },
+      {
+        "topic": "prompt-engineering",
+        "weight": 15
+      },
+      {
+        "topic": "hooks-permissions",
+        "weight": 10
+      },
+      {
+        "topic": "memory-context",
+        "weight": 10
+      },
+      {
+        "topic": "governance-risk",
+        "weight": 5
+      }
+    ]
+  }
 }

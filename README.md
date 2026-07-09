@@ -64,3 +64,22 @@ Each profile includes what it is trained to do, what it can/cannot do, core fina
 - Flashcards are larger and easier to read.
 - Desktop and ultra-wide layouts scale to larger browser widths.
 - Mobile card and flashcard sizing has been improved.
+
+
+## Topic-driven learning upgrade
+
+This version adds:
+- shared topic taxonomy
+- topic filters for modules, flashcards, quizzes and certification exams
+- weak-area tracking
+- stronger quiz reset behaviour
+- source-watch automation for official documentation changes
+
+## GitHub Actions included
+
+- `.github/workflows/pages.yml` deploys the static portal to GitHub Pages.
+- `.github/workflows/source-watch.yml` checks official documentation weekly and opens a review issue if source pages change.
+
+See:
+- `docs/topic-learning-design.md`
+- `docs/source-watch-workflow.md`

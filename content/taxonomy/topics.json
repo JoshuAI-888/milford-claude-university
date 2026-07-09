@@ -1,0 +1,80 @@
+[
+  {
+    "id": "claude-foundations",
+    "name": "Claude Foundations",
+    "description": "Claude basics, safe use, capabilities and boundaries.",
+    "default_weight": 10
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "description": "Codebase reading, file edits, commands, IDE/terminal workflows.",
+    "default_weight": 12
+  },
+  {
+    "id": "managed-agents",
+    "name": "Managed Agents",
+    "description": "Cloud-hosted agents, harnesses, lifecycle, orchestration and deployment.",
+    "default_weight": 12
+  },
+  {
+    "id": "mcp-tools",
+    "name": "MCP & Tools",
+    "description": "Tool access, Model Context Protocol, APIs, databases and permission design.",
+    "default_weight": 12
+  },
+  {
+    "id": "prompt-engineering",
+    "name": "Prompt Engineering",
+    "description": "Instructions, examples, decomposition, role/context and output control.",
+    "default_weight": 10
+  },
+  {
+    "id": "structured-outputs",
+    "name": "Structured Outputs",
+    "description": "Schema-style outputs, JSON consistency and application reliability.",
+    "default_weight": 8
+  },
+  {
+    "id": "memory-context",
+    "name": "Memory & Context",
+    "description": "CLAUDE.md, project memory, context management and source refresh.",
+    "default_weight": 8
+  },
+  {
+    "id": "hooks-permissions",
+    "name": "Hooks & Permissions",
+    "description": "Deterministic controls, allowed tools, commands and lifecycle hooks.",
+    "default_weight": 8
+  },
+  {
+    "id": "financial-services-agents",
+    "name": "Financial Services Agents",
+    "description": "Anthropic financial-services agent templates and investment workflow patterns.",
+    "default_weight": 12
+  },
+  {
+    "id": "investment-analyst-workflows",
+    "name": "Investment Analyst Workflows",
+    "description": "Research support, KPI extraction, source review and investment committee prep.",
+    "default_weight": 10
+  },
+  {
+    "id": "quant-portfolio-analytics",
+    "name": "Quant & Portfolio Analytics",
+    "description": "Risk/return formulas, factor thinking, PM and quant use cases.",
+    "default_weight": 10
+  },
+  {
+    "id": "governance-risk",
+    "name": "Governance & Risk",
+    "description": "Human review, model risk, auditability, source control and responsible AI.",
+    "default_weight": 14
+  },
+  {
+    "id": "milford-use-cases",
+    "name": "Milford Use Cases",
+    "description": "Milford-style analyst, PM, platform and enterprise adoption scenarios.",
+    "default_weight": 10
+  }
+]
