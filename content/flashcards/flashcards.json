@@ -15,7 +15,15 @@
         "quality": "Official Anthropic engineering source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Claude / AI",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-mcp",
@@ -33,7 +41,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Claude / AI",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-claude-md",
@@ -51,7 +67,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-hook",
@@ -69,7 +93,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-permission",
@@ -87,7 +119,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-structured-output",
@@ -105,7 +145,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Prompt Engineering",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-prompt-engineering",
@@ -123,7 +171,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "prompt-engineering",
+    "subtopic": "Prompt Engineering",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-context-management",
@@ -141,7 +197,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "memory-context",
+    "subtopic": "Claude / AI",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-managed-agent",
@@ -159,7 +223,15 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "managed-agents",
+    "subtopic": "Claude / AI",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-claude-code",
@@ -177,7 +249,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Claude Code",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-alpha",
@@ -195,7 +275,15 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "quant-portfolio-analytics",
+    "subtopic": "Investment",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-sharpe-ratio",
@@ -213,7 +301,15 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "quant-portfolio-analytics",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-tracking-error",
@@ -231,7 +327,15 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-foundations",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-information-ratio",
@@ -249,7 +353,15 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-foundations",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-expected-credit-loss",
@@ -267,7 +379,15 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-foundations",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-module-agentic-architecture",
@@ -285,7 +405,15 @@
         "quality": "Official Anthropic engineering source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Milford Claude Architect / Platform Lead",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-module-tool-design-mcp",
@@ -303,7 +431,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Milford Claude Architect / Platform Lead",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-module-claude-code-workflows",
@@ -321,7 +457,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Milford Claude Architect / Platform Lead",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-module-prompt-structured-output",
@@ -339,7 +483,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Milford Claude Architect / Platform Lead",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-module-context-reliability",
@@ -357,7 +509,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Milford Claude Architect / Platform Lead",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-module-claude-business-practitioner",
@@ -375,7 +535,15 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "memory-context",
+    "subtopic": "Milford Claude Business Practitioner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-module-claude-financial-analyst-practitioner",
@@ -400,7 +568,15 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "prompt-engineering",
+    "subtopic": "Milford Claude Financial Analyst Practitioner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-pitch-agent",
@@ -425,7 +601,15 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Finance agents announcement"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-pitch-agent",
@@ -450,7 +634,15 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Finance agents announcement"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-meeting-prep-agent",
@@ -468,7 +660,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Meeting Prep Agent"
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-meeting-prep-agent",
@@ -486,7 +686,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Meeting Prep Agent"
       }
-    ]
+    ],
+    "topic": "memory-context",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-market-researcher",
@@ -504,7 +712,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Market Researcher"
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-market-researcher",
@@ -522,7 +738,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Market Researcher"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-earnings-reviewer",
@@ -540,7 +764,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Earnings Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-earnings-reviewer",
@@ -558,7 +790,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Earnings Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-model-builder",
@@ -576,7 +816,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Model Builder"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-model-builder",
@@ -594,7 +842,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Model Builder"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-valuation-reviewer",
@@ -612,7 +868,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Valuation Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-valuation-reviewer",
@@ -630,7 +894,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Valuation Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-gl-reconciler",
@@ -648,7 +920,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: GL Reconciler"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-gl-reconciler",
@@ -666,7 +946,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: GL Reconciler"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-month-end-closer",
@@ -684,7 +972,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Month-End Closer"
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "fc-agent-concepts-month-end-closer",
@@ -702,7 +998,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Month-End Closer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-statement-auditor",
@@ -720,7 +1024,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Statement Auditor"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-statement-auditor",
@@ -738,7 +1050,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Statement Auditor"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-kyc-screener",
@@ -756,7 +1076,15 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: KYC Screener"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "fc-agent-concepts-kyc-screener",
@@ -774,6 +1102,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: KYC Screener"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agent Concepts",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   }
 ]

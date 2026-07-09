@@ -37,7 +37,14 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Agentic Architecture & Orchestration",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-0002",
@@ -70,7 +77,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Tool Design & MCP Integration",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0003",
@@ -103,7 +117,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code Configuration & Workflows",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0004",
@@ -136,7 +157,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code Configuration & Workflows",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0005",
@@ -169,7 +197,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "memory-context",
+    "subtopic": "Context Management, Memory & Reliability",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0006",
@@ -202,7 +237,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Context Management, Memory & Reliability",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0007",
@@ -235,7 +277,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Prompt Engineering & Structured Outputs",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0008",
@@ -275,7 +324,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Prompt Engineering & Structured Outputs",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0009",
@@ -315,7 +371,14 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Claude Financial Services",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-0010",
@@ -355,7 +418,14 @@
         "quality": "Official Anthropic engineering source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "managed-agents",
+    "subtopic": "Managed Agents",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0011",
@@ -395,7 +465,14 @@
         "quality": "Official Milford public source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "investment-analyst-workflows",
+    "subtopic": "Investment Analyst Practitioner",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-0012",
@@ -428,7 +505,14 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "milford-use-cases",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-0013",
@@ -461,7 +545,14 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "quant-portfolio-analytics",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-0014",
@@ -501,7 +592,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Tool Design & MCP Integration",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Architect / Platform Lead",
+    "source_sensitivity": "high"
   },
   {
     "id": "cert-0015",
@@ -541,7 +639,14 @@
         "quality": "Official Milford public source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Claude Financial Services",
+    "persona": [
+      "Josh / Milford AI enablement / investment team"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-pitch-agent",
@@ -582,7 +687,14 @@
         "relevant_section": "Finance agents announcement"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-meeting-prep-agent",
@@ -616,7 +728,14 @@
         "relevant_section": "Agents table: Meeting Prep Agent"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-market-researcher",
@@ -650,7 +769,14 @@
         "relevant_section": "Agents table: Market Researcher"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-earnings-reviewer",
@@ -684,7 +810,14 @@
         "relevant_section": "Agents table: Earnings Reviewer"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-model-builder",
@@ -718,7 +851,14 @@
         "relevant_section": "Agents table: Model Builder"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-valuation-reviewer",
@@ -752,7 +892,14 @@
         "relevant_section": "Agents table: Valuation Reviewer"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-gl-reconciler",
@@ -786,7 +933,14 @@
         "relevant_section": "Agents table: GL Reconciler"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-month-end-closer",
@@ -820,7 +974,14 @@
         "relevant_section": "Agents table: Month-End Closer"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-statement-auditor",
@@ -854,7 +1015,14 @@
         "relevant_section": "Agents table: Statement Auditor"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   },
   {
     "id": "cert-agent-kyc-screener",
@@ -888,6 +1056,13 @@
         "relevant_section": "Agents table: KYC Screener"
       }
     ],
-    "track": "Milford Claude Financial Analyst Practitioner"
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "Milford Claude Financial Analyst Practitioner",
+    "source_sensitivity": "medium"
   }
 ]

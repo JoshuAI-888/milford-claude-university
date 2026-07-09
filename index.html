@@ -1,52 +1,12 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <meta name="theme-color" content="#f37021"/>
-  <title>Milford AI University — Claude Certification Enhanced</title>
-  <link rel="manifest" href="manifest.json"/>
-  <link rel="stylesheet" href="src/css/styles.css"/>
-</head>
-<body>
-<header class="topbar">
-  <div class="brand"><img src="assets/milford-logo.svg" alt="" onerror="this.style.display='none'"><span>Milford AI University</span></div>
-  <nav class="desktop-nav">
-    <a href="#dashboard">Dashboard</a><a href="#modules">Knowledge</a><a href="#agents">Agents</a><a href="#flashcards">Flashcards</a><a href="#quiz">Quiz</a><a href="#certification">Certification</a><a href="#sources">Sources</a>
-  </nav>
-</header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="theme-color" content="#f37021"/><title>Milford AI University — Topic & Source Watch</title><link rel="manifest" href="manifest.json"/><link rel="stylesheet" href="src/css/styles.css"/></head>
+<body><header class="topbar"><div class="brand"><img src="assets/milford-logo.svg" alt="" onerror="this.style.display='none'"><span>Milford AI University</span></div><nav class="desktop-nav"><a href="#dashboard">Dashboard</a><a href="#modules">Knowledge</a><a href="#flashcards">Flashcards</a><a href="#quiz">Quiz</a><a href="#certification">Certification</a><a href="#sources">Sources</a></nav></header>
 <main>
-<section class="hero" id="dashboard">
-  <div>
-    <p class="eyebrow">Claude certification-style learning • official-source grounded</p>
-    <h1>Learn fast. Get the answer wrong once, then never forget why.</h1>
-    <p class="lead">Every quiz, flashcard and certification question includes detailed explanations, wrong-answer reasoning and direct links to source material.</p>
-    <div class="actions"><button data-jump="#quiz">Start random quiz</button><button data-jump="#certification" class="secondary">Start certification mode</button></div>
-  </div>
-  <aside class="hero-card">
-    <h2>Progress</h2><p id="progressSummary">Loading...</p><div class="progress-ring"><span id="progressPercent">0%</span></div>
-  </aside>
-</section>
-
-<section class="section" id="modules"><div class="section-title"><p class="eyebrow">Knowledge base</p><h2>Claude domains and Milford use cases</h2></div><div id="moduleGrid" class="grid"></div></section>
-
-
-<section class="section" id="agents"><div class="section-title"><p class="eyebrow">Anthropic financial-services agents</p><h2>Each agent, decoded for analyst, quant and PM use</h2><p>These are workflow accelerators, not autonomous investment decision makers. Every card includes ELI10, concepts, abbreviations, use cases, Milford return link and source links.</p></div><div id="agentGrid" class="grid agent-grid"></div></section>
-
-<section class="section" id="glossary"><div class="section-title"><p class="eyebrow">Glossary</p><h2>Searchable definitions</h2></div><div class="toolbar"><input id="glossarySearch" placeholder="Search terms..."><select id="glossaryCategory"><option value="">All categories</option></select><button id="expandAll">Expand all</button><button id="collapseAll">Collapse all</button></div><div id="glossaryList" class="accordion"></div></section>
-
-<section class="section split" id="flashcards"><div><p class="eyebrow">Fast learning</p><h2>Flashcards with source-linked explanations</h2><p>Flip the card. The back includes the answer, explanation, learning takeaway and source links.</p></div><div class="flashcard" id="flashcard"><div class="flash-inner"><div class="flash-front" id="flashFront"></div><div class="flash-back" id="flashBack"></div></div></div><div class="actions full"><button id="flipCard">Flip</button><button id="nextCard">Next random card</button></div></section>
-
-<section class="section" id="quiz"><div class="section-title"><p class="eyebrow">Quiz mode</p><h2>Randomised questions with wrong-answer explanations</h2></div><div class="toolbar"><select id="quizDomain"><option value="">All domains</option></select><button id="newQuiz">New 10-question quiz</button><button id="resetScore">Reset score</button></div><p id="scoreBox" class="score"></p><div id="quizBox"></div></section>
-
-<section class="section" id="certification"><div class="section-title"><p class="eyebrow">Certification mode</p><h2>Diagnostic, mock exam and weak-area review</h2></div><div id="certTracks" class="grid"></div><div class="toolbar"><select id="certTrack"></select><select id="examMode"></select><button id="startExam">Start exam</button></div><p id="examScore" class="score"></p><div id="examBox"></div></section>
-
+<section class="hero" id="dashboard"><div><p class="eyebrow">Topic-driven learning • source-watch enabled</p><h1>Choose a topic. Drill it. Certify it. Keep it current.</h1><p class="lead">Topic-specific flashcards, quizzes, certification exams, weak-area review, and automated source-change detection for official documentation.</p><div class="actions"><button data-jump="#quiz">Start quiz</button><button data-jump="#certification" class="secondary">Start certification</button></div></div><aside class="hero-card"><h2>Progress</h2><p id="progressSummary">Loading...</p><p id="weakAreaBox" class="score">No weak areas yet.</p><div class="progress-ring"><span id="progressPercent">0%</span></div></aside></section>
+<section class="section" id="modules"><div class="section-title"><p class="eyebrow">Knowledge base</p><h2>Filter modules by topic</h2></div><div class="toolbar"><select id="moduleTopic"></select></div><div id="moduleGrid" class="grid"></div></section>
+<section class="section" id="flashcards"><div class="section-title"><p class="eyebrow">Fast learning</p><h2>Flashcards by topic</h2></div><div class="toolbar"><select id="flashTopic"></select><select id="flashMode"><option value="random">Random</option><option value="weak">Weak areas</option></select></div><div class="flashcard" id="flashcard"><div class="flash-inner"><div class="flash-front" id="flashFront"></div><div class="flash-back" id="flashBack"></div></div></div><div class="actions"><button id="flipCard">Flip</button><button id="nextCard">Next card</button></div></section>
+<section class="section" id="quiz"><div class="section-title"><p class="eyebrow">Quiz mode</p><h2>Randomised questions by topic</h2></div><div class="toolbar"><select id="quizTopic"></select><select id="quizCount"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option></select><button id="newQuiz">New quiz</button><button id="resetScore">Reset quiz</button><button id="resetAllState" class="secondary">Reset all learning state</button></div><p id="scoreBox" class="score"></p><div id="quizBox"></div></section>
+<section class="section" id="certification"><div class="section-title"><p class="eyebrow">Certification mode</p><h2>Track, topic and exam mode</h2></div><div id="certTracks" class="grid"></div><div class="toolbar"><select id="certTrack"></select><select id="examTopic"></select><select id="examMode"></select><button id="startExam">Start exam</button></div><p id="examScore" class="score"></p><div id="examBox"></div></section>
+<section class="section" id="glossary"><div class="section-title"><p class="eyebrow">Glossary</p><h2>Search by topic</h2></div><div class="toolbar"><input id="glossarySearch" placeholder="Search terms..."/><select id="glossaryTopic"></select><button id="expandAll">Expand all</button><button id="collapseAll">Collapse all</button></div><div id="glossaryList" class="accordion"></div></section>
 <section class="section" id="formulas"><div class="section-title"><p class="eyebrow">Formulas</p><h2>Investment calculators</h2></div><select id="formulaSelect"></select><div id="formulaPanel" class="panel"></div></section>
-
-<section class="section" id="sources"><div class="section-title"><p class="eyebrow">Source registry</p><h2>Grounding and source quality</h2></div><div id="sourceList" class="source-list"></div></section>
-</main>
-<nav class="bottom-nav"><a href="#dashboard">Home</a><a href="#flashcards">Cards</a><a href="#quiz">Quiz</a><a href="#certification">Cert</a><a href="#sources">Sources</a></nav>
-<footer>Educational decision-support only. Not financial advice. Verify current data and official documentation before production use.</footer>
-<script src="src/js/app.js"></script>
-</body>
-</html>
+<section class="section" id="sources"><div class="section-title"><p class="eyebrow">Source registry</p><h2>Watched documentation</h2></div><div id="sourceList" class="source-list"></div></section>
+</main><nav class="bottom-nav"><a href="#dashboard">Home</a><a href="#flashcards">Cards</a><a href="#quiz">Quiz</a><a href="#certification">Cert</a><a href="#sources">Sources</a></nav><footer>Educational decision-support only. Not financial advice. Official documentation changes trigger review issues; learning content does not silently update.</footer><script src="src/js/app.js"></script></body></html>

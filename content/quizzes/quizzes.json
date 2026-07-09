@@ -37,7 +37,14 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Agentic Architecture & Orchestration",
+    "persona": [
+      "Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0002",
@@ -70,7 +77,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Tool Design & MCP Integration",
+    "persona": [
+      "Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0003",
@@ -103,7 +117,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code Configuration & Workflows",
+    "persona": [
+      "Developer"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0004",
@@ -136,7 +157,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Claude Code Configuration & Workflows",
+    "persona": [
+      "Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0005",
@@ -169,7 +197,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "memory-context",
+    "subtopic": "Context Management, Memory & Reliability",
+    "persona": [
+      "Developer"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0006",
@@ -202,7 +237,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "claude-code",
+    "subtopic": "Context Management, Memory & Reliability",
+    "persona": [
+      "Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0007",
@@ -235,7 +277,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Prompt Engineering & Structured Outputs",
+    "persona": [
+      "Developer"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0008",
@@ -275,7 +324,14 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "structured-outputs",
+    "subtopic": "Prompt Engineering & Structured Outputs",
+    "persona": [
+      "Business User"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0009",
@@ -315,7 +371,14 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Claude Financial Services",
+    "persona": [
+      "Investment Analyst"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0010",
@@ -355,7 +418,14 @@
         "quality": "Official Anthropic engineering source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "managed-agents",
+    "subtopic": "Managed Agents",
+    "persona": [
+      "Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high"
   },
   {
     "id": "q-0011",
@@ -395,7 +465,14 @@
         "quality": "Official Milford public source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "investment-analyst-workflows",
+    "subtopic": "Investment Analyst Practitioner",
+    "persona": [
+      "Investment Analyst"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0012",
@@ -428,7 +505,14 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "investment-analyst-workflows",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Investment Analyst"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0013",
@@ -461,7 +545,14 @@
         "quality": "Regulator / official investor education",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "quant-portfolio-analytics",
+    "subtopic": "Investment Formula",
+    "persona": [
+      "Portfolio Manager"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0014",
@@ -501,7 +592,14 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Finance agents announcement"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0015",
@@ -534,7 +632,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Meeting Prep Agent"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0016",
@@ -567,7 +672,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Market Researcher"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0017",
@@ -600,7 +712,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Earnings Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0018",
@@ -633,7 +752,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Model Builder"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0019",
@@ -666,7 +792,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Valuation Reviewer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0020",
@@ -699,7 +832,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: GL Reconciler"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0021",
@@ -732,7 +872,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Month-End Closer"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0022",
@@ -765,7 +912,14 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: Statement Auditor"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
   },
   {
     "id": "q-0023",
@@ -798,6 +952,169 @@
         "quality": "Official Anthropic repository",
         "relevant_section": "Agents table: KYC Screener"
       }
-    ]
+    ],
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "persona": [
+      "Josh / Analyst / PM / Platform Lead"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium"
+  },
+  {
+    "id": "topic-q-0024",
+    "topic": "claude-code",
+    "subtopic": "Claude Code",
+    "domain": "Claude Code",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Milford learner",
+    "question": "In this portal workflow, what should Codex/Claude Code read before editing files?",
+    "options": [
+      "The AGENTS.md / repo context files",
+      "Only index.html",
+      "Nothing; edit immediately",
+      "Only screenshots"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This answer is correct based on the linked source and safe operating model for this topic.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic."
+    ],
+    "quick_learning_takeaway": "Use the source-grounded explanation, not memory or guesswork.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Source material for this learning item."
+      }
+    ],
+    "persona": [
+      "Josh / Milford learner"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high",
+    "correct_explanation": "This answer is correct based on the linked source and safe operating model for this topic."
+  },
+  {
+    "id": "topic-q-0025",
+    "topic": "mcp-tools",
+    "subtopic": "MCP & Tools",
+    "domain": "MCP & Tools",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Milford learner",
+    "question": "What is the safest first design question before connecting Claude to an MCP tool?",
+    "options": [
+      "What data and actions should this tool access?",
+      "How can we remove approvals?",
+      "Can it trade automatically?",
+      "How can we avoid logging?"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This answer is correct based on the linked source and safe operating model for this topic.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic."
+    ],
+    "quick_learning_takeaway": "Use the source-grounded explanation, not memory or guesswork.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Source material for this learning item."
+      }
+    ],
+    "persona": [
+      "Josh / Milford learner"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "high",
+    "correct_explanation": "This answer is correct based on the linked source and safe operating model for this topic."
+  },
+  {
+    "id": "topic-q-0026",
+    "topic": "governance-risk",
+    "subtopic": "Governance & Risk",
+    "domain": "Governance & Risk",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Milford learner",
+    "question": "Why should source documentation changes create a review issue instead of silently updating quiz answers?",
+    "options": [
+      "Certification content needs human validation and auditability",
+      "Automation should never run",
+      "GitHub cannot schedule workflows",
+      "Source links are irrelevant"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This answer is correct based on the linked source and safe operating model for this topic.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic."
+    ],
+    "quick_learning_takeaway": "Use the source-grounded explanation, not memory or guesswork.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Source material for this learning item."
+      }
+    ],
+    "persona": [
+      "Josh / Milford learner"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium",
+    "correct_explanation": "This answer is correct based on the linked source and safe operating model for this topic."
+  },
+  {
+    "id": "topic-q-0027",
+    "topic": "financial-services-agents",
+    "subtopic": "Financial Services Agents",
+    "domain": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Milford learner",
+    "question": "What is the safest framing for Anthropic financial-services agents in Milford?",
+    "options": [
+      "Research acceleration with qualified human review",
+      "Autonomous investment advice",
+      "Guaranteed returns",
+      "Replacing PMs"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This answer is correct based on the linked source and safe operating model for this topic.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic.",
+      "Wrong: this does not match the source-grounded operating model for this topic."
+    ],
+    "quick_learning_takeaway": "Use the source-grounded explanation, not memory or guesswork.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Source material for this learning item."
+      }
+    ],
+    "persona": [
+      "Josh / Milford learner"
+    ],
+    "certification_track": "General",
+    "source_sensitivity": "medium",
+    "correct_explanation": "This answer is correct based on the linked source and safe operating model for this topic."
   }
 ]

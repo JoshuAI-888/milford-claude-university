@@ -5,7 +5,10 @@
     "url": "https://docs.anthropic.com/en/docs/intro-to-claude",
     "quality": "Official Anthropic documentation",
     "use_for": "Claude platform overview, model capabilities, general Claude positioning.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-claude-code-overview",
@@ -13,7 +16,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
     "quality": "Official Anthropic documentation",
     "use_for": "Claude Code capability: reads codebase, edits files, runs commands, integrates with tools.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-claude-code-memory",
@@ -21,7 +27,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
     "quality": "Official Anthropic documentation",
     "use_for": "CLAUDE.md, auto memory, repo-level context and project instructions.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-claude-code-settings",
@@ -29,7 +38,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
     "quality": "Official Anthropic documentation",
     "use_for": "Team-shared settings, permissions, hooks, MCP servers, local overrides.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-claude-code-hooks",
@@ -37,7 +49,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide",
     "quality": "Official Anthropic documentation",
     "use_for": "Deterministic lifecycle controls for Claude Code workflows.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-claude-code-mcp",
@@ -45,7 +60,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
     "quality": "Official Anthropic documentation",
     "use_for": "MCP as a standard for external tools, databases and APIs.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-prompt-engineering-overview",
@@ -53,7 +71,10 @@
     "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
     "quality": "Official Anthropic documentation",
     "use_for": "Prompt engineering scope and when prompting is or is not the right lever.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-prompting-best-practices",
@@ -61,7 +82,10 @@
     "url": "https://docs.anthropic.com/claude/prompt-library",
     "quality": "Official Anthropic documentation",
     "use_for": "Clarity, examples, XML structuring, thinking, and agentic systems.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-structured-outputs",
@@ -69,7 +93,10 @@
     "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/increase-consistency",
     "quality": "Official Anthropic documentation",
     "use_for": "Structured outputs and schema compliance guidance.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-extended-thinking",
@@ -77,7 +104,10 @@
     "url": "https://docs.anthropic.com/en/docs/build-with-claude/extended-thinking",
     "quality": "Official Anthropic documentation",
     "use_for": "Extended thinking behaviour, cost/token considerations, and reasoning mode context.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-subagents",
@@ -85,7 +115,10 @@
     "url": "https://docs.anthropic.com/en/docs/claude-code/sub-agents",
     "quality": "Official Anthropic documentation",
     "use_for": "Subagents, delegated workflows, and permission considerations.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-financial-services-repo",
@@ -93,7 +126,10 @@
     "url": "https://github.com/anthropics/financial-services",
     "quality": "Official Anthropic repository",
     "use_for": "Financial services agent templates, Claude Cowork plugins and Managed Agent templates.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-finance-agents-announcement",
@@ -101,7 +137,10 @@
     "url": "https://www.anthropic.com/news/finance-agents",
     "quality": "Official Anthropic announcement",
     "use_for": "Ten finance agent templates and supported financial-services workflow framing.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-managed-agents-blog",
@@ -109,7 +148,10 @@
     "url": "https://claude.com/blog/claude-managed-agents",
     "quality": "Official Anthropic announcement",
     "use_for": "Managed Agents as composable APIs for cloud-hosted agents.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "anthropic-managed-agents-engineering",
@@ -117,7 +159,10 @@
     "url": "https://www.anthropic.com/engineering/managed-agents",
     "quality": "Official Anthropic engineering source",
     "use_for": "Managed agents architecture and brain/hands separation idea.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "high",
+    "last_hash": ""
   },
   {
     "id": "claude-certification-guide-team",
@@ -125,7 +170,10 @@
     "url": "https://claudecertificationguide.com/for-your-team",
     "quality": "Third-party community study guide / structure inspiration only",
     "use_for": "Certification-style structure inspiration; not authoritative grounding for Claude product facts.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "medium",
+    "last_hash": ""
   },
   {
     "id": "claude-certification-guide-learn",
@@ -133,7 +181,10 @@
     "url": "https://claudecertificationguide.com/learn",
     "quality": "Third-party community study guide / structure inspiration only",
     "use_for": "Five-domain study structure inspiration; not copied content.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "medium",
+    "last_hash": ""
   },
   {
     "id": "milford-about-us",
@@ -141,7 +192,10 @@
     "url": "https://milfordasset.com/about-us",
     "quality": "Official Milford public source",
     "use_for": "Milford public positioning and investment-management design context.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "medium",
+    "last_hash": ""
   },
   {
     "id": "sec-investor",
@@ -149,6 +203,9 @@
     "url": "https://www.investor.gov/",
     "quality": "Regulator / official investor education",
     "use_for": "Investment education and glossary cross-checking.",
-    "last_checked": "2026-07-09"
+    "last_checked": "2026-07-09",
+    "watch": true,
+    "source_sensitivity": "medium",
+    "last_hash": ""
   }
 ]

@@ -23,7 +23,16 @@
         "quality": "Official Anthropic engineering source",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Agentic Architecture & Orchestration",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "tool-design-mcp",
@@ -49,7 +58,16 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Tool Design & MCP Integration",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "claude-code-workflows",
@@ -75,7 +93,16 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Claude Code Configuration & Workflows",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "prompt-structured-output",
@@ -101,7 +128,16 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Prompt Engineering & Structured Outputs",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "context-reliability",
@@ -127,7 +163,16 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "mcp-tools",
+    "subtopic": "Context Management, Memory & Reliability",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "high"
   },
   {
     "id": "claude-business-practitioner",
@@ -152,7 +197,16 @@
         "quality": "Official Anthropic documentation",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "prompt-engineering",
+    "subtopic": "Claude for Business Users",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   },
   {
     "id": "claude-financial-analyst-practitioner",
@@ -184,6 +238,15 @@
         "quality": "Official Anthropic announcement",
         "relevant_section": "Read the official source for the detail behind this explanation."
       }
-    ]
+    ],
+    "topic": "prompt-engineering",
+    "subtopic": "Claude for Investment Analysts",
+    "difficulty": "beginner",
+    "persona": [
+      "Josh",
+      "Analyst",
+      "Platform Lead"
+    ],
+    "source_sensitivity": "medium"
   }
 ]
