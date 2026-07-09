@@ -1,0 +1,104 @@
+[
+  {
+    "id": "expected-credit-loss",
+    "name": "Expected Credit Loss",
+    "formula": "ECL = PD × LGD × EAD",
+    "variables": {
+      "PD": "Probability of Default",
+      "LGD": "Loss Given Default",
+      "EAD": "Exposure at Default"
+    },
+    "example": {
+      "pd": 0.02,
+      "lgd": 0.45,
+      "ead": 1000000,
+      "result": 9000
+    },
+    "interpretation": "A 2% PD, 45% LGD and $1m EAD gives $9,000 expected credit loss.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "sharpe-ratio",
+    "name": "Sharpe Ratio",
+    "formula": "Sharpe Ratio = (Portfolio Return - Risk-Free Rate) / Portfolio Volatility",
+    "variables": {
+      "Portfolio Return": "Portfolio return",
+      "Risk-Free Rate": "Risk-free rate",
+      "Portfolio Volatility": "Standard deviation of returns"
+    },
+    "example": {
+      "portfolio_return": 0.1,
+      "risk_free_rate": 0.04,
+      "volatility": 0.12,
+      "result": 0.5
+    },
+    "interpretation": "0.50 units of excess return per unit of volatility, with limitations around tail risk.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "capm",
+    "name": "CAPM Expected Return",
+    "formula": "CAPM Expected Return = Rf + β × (Rm - Rf)",
+    "variables": {
+      "Rf": "Risk-free rate",
+      "β": "Market beta",
+      "Rm": "Expected market return"
+    },
+    "example": {
+      "rf": 0.04,
+      "beta": 1.2,
+      "market_return": 0.09,
+      "result": 0.1
+    },
+    "interpretation": "Expected return is 10% in this simplified example.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "information-ratio",
+    "name": "Information Ratio",
+    "formula": "Information Ratio = Active Return / Tracking Error",
+    "variables": {
+      "Active Return": "Portfolio return minus benchmark return",
+      "Tracking Error": "Volatility of active return"
+    },
+    "example": {
+      "active_return": 0.03,
+      "tracking_error": 0.06,
+      "result": 0.5
+    },
+    "interpretation": "The manager earned 0.50 active-return units per unit of active risk.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,779 @@
+[
+  {
+    "id": "fc-agentic-workflow",
+    "category": "Claude / AI",
+    "difficulty": "beginner",
+    "front": "What is Agentic workflow?",
+    "back": "A workflow where Claude uses instructions, context and tools to complete multi-step tasks with supervision.",
+    "explanation": "A workflow where Claude uses instructions, context and tools to complete multi-step tasks with supervision. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Agentic workflow is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-mcp",
+    "category": "Claude / AI",
+    "difficulty": "beginner",
+    "front": "What is MCP?",
+    "back": "Model Context Protocol; an open standard for connecting Claude Code to external tools, databases and APIs.",
+    "explanation": "Model Context Protocol; an open standard for connecting Claude Code to external tools, databases and APIs. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: MCP is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-claude-md",
+    "category": "Claude Code",
+    "difficulty": "beginner",
+    "front": "What is CLAUDE.md?",
+    "back": "A repo or project instruction file that gives Claude persistent context at the start of sessions.",
+    "explanation": "A repo or project instruction file that gives Claude persistent context at the start of sessions. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: CLAUDE.md is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-hook",
+    "category": "Claude Code",
+    "difficulty": "beginner",
+    "front": "What is Hook?",
+    "back": "A deterministic command or handler that runs at defined points in Claude Code's lifecycle.",
+    "explanation": "A deterministic command or handler that runs at defined points in Claude Code's lifecycle. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Hook is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-hooks",
+        "label": "Claude Code hooks",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-permission",
+    "category": "Claude Code",
+    "difficulty": "beginner",
+    "front": "What is Permission?",
+    "back": "A control defining what Claude Code can access or execute in a project or environment.",
+    "explanation": "A control defining what Claude Code can access or execute in a project or environment. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Permission is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-structured-output",
+    "category": "Prompt Engineering",
+    "difficulty": "beginner",
+    "front": "What is Structured output?",
+    "back": "A response format designed to conform to a schema, useful when applications need predictable data.",
+    "explanation": "A response format designed to conform to a schema, useful when applications need predictable data. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Structured output is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-structured-outputs",
+        "label": "Increase output consistency / Structured Outputs",
+        "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/increase-consistency",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-prompt-engineering",
+    "category": "Prompt Engineering",
+    "difficulty": "beginner",
+    "front": "What is Prompt engineering?",
+    "back": "The practice of shaping model inputs to improve task performance when prompting is the right lever.",
+    "explanation": "The practice of shaping model inputs to improve task performance when prompting is the right lever. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Prompt engineering is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-prompt-engineering-overview",
+        "label": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-context-management",
+    "category": "Claude / AI",
+    "difficulty": "beginner",
+    "front": "What is Context management?",
+    "back": "The discipline of choosing what information Claude receives, where it lives, and how it is refreshed.",
+    "explanation": "The discipline of choosing what information Claude receives, where it lives, and how it is refreshed. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Context management is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-managed-agent",
+    "category": "Claude / AI",
+    "difficulty": "beginner",
+    "front": "What is Managed Agent?",
+    "back": "A cloud-hosted agent deployment pattern with managed harness/infrastructure for production agent workflows.",
+    "explanation": "A cloud-hosted agent deployment pattern with managed harness/infrastructure for production agent workflows. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Managed Agent is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-blog",
+        "label": "Claude Managed Agents announcement",
+        "url": "https://claude.com/blog/claude-managed-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-claude-code",
+    "category": "Claude Code",
+    "difficulty": "beginner",
+    "front": "What is Claude Code?",
+    "back": "Anthropic's agentic coding tool that reads codebases, edits files, runs commands and integrates with development tools.",
+    "explanation": "Anthropic's agentic coding tool that reads codebases, edits files, runs commands and integrates with development tools. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Claude Code is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-overview",
+        "label": "Claude Code overview",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-alpha",
+    "category": "Investment",
+    "difficulty": "beginner",
+    "front": "What is Alpha?",
+    "back": "Return beyond what market beta, factor exposure or modelled risk would explain.",
+    "explanation": "Return beyond what market beta, factor exposure or modelled risk would explain. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Alpha is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-sharpe-ratio",
+    "category": "Investment Formula",
+    "difficulty": "beginner",
+    "front": "What is Sharpe Ratio?",
+    "back": "Excess return divided by portfolio volatility; a simplified risk-adjusted return measure.",
+    "explanation": "Excess return divided by portfolio volatility; a simplified risk-adjusted return measure. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Sharpe Ratio is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-tracking-error",
+    "category": "Investment Formula",
+    "difficulty": "beginner",
+    "front": "What is Tracking Error?",
+    "back": "Volatility of active return relative to a benchmark.",
+    "explanation": "Volatility of active return relative to a benchmark. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Tracking Error is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-information-ratio",
+    "category": "Investment Formula",
+    "difficulty": "beginner",
+    "front": "What is Information Ratio?",
+    "back": "Active return divided by tracking error.",
+    "explanation": "Active return divided by tracking error. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Information Ratio is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-expected-credit-loss",
+    "category": "Investment Formula",
+    "difficulty": "beginner",
+    "front": "What is Expected Credit Loss?",
+    "back": "Credit loss estimate calculated as PD × LGD × EAD.",
+    "explanation": "Credit loss estimate calculated as PD × LGD × EAD. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "quick_learning_takeaway": "Remember: Expected Credit Loss is useful only when you understand the boundary and source context behind it.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-agentic-architecture",
+    "category": "Milford Claude Architect / Platform Lead",
+    "difficulty": "intermediate",
+    "front": "Why does Agentic Architecture & Orchestration matter?",
+    "back": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "quick_learning_takeaway": "Treating a prompt as a production system.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-tool-design-mcp",
+    "category": "Milford Claude Architect / Platform Lead",
+    "difficulty": "intermediate",
+    "front": "Why does Tool Design & MCP Integration matter?",
+    "back": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "quick_learning_takeaway": "Treating a prompt as a production system.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-claude-code-workflows",
+    "category": "Milford Claude Architect / Platform Lead",
+    "difficulty": "intermediate",
+    "front": "Why does Claude Code Configuration & Workflows matter?",
+    "back": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "quick_learning_takeaway": "Treating a prompt as a production system.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-overview",
+        "label": "Claude Code overview",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-prompt-structured-output",
+    "category": "Milford Claude Architect / Platform Lead",
+    "difficulty": "intermediate",
+    "front": "Why does Prompt Engineering & Structured Outputs matter?",
+    "back": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "quick_learning_takeaway": "Treating a prompt as a production system.",
+    "source_refs": [
+      {
+        "id": "anthropic-prompt-engineering-overview",
+        "label": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-context-reliability",
+    "category": "Milford Claude Architect / Platform Lead",
+    "difficulty": "intermediate",
+    "front": "Why does Context Management, Memory & Reliability matter?",
+    "back": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "quick_learning_takeaway": "Treating a prompt as a production system.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-claude-business-practitioner",
+    "category": "Milford Claude Business Practitioner",
+    "difficulty": "intermediate",
+    "front": "Why does Claude for Business Users matter?",
+    "back": "Business adoption fails when users either underuse Claude or trust it too blindly.",
+    "explanation": "Business users should understand context boundaries, source quality, review controls, and when to escalate to platform teams.",
+    "quick_learning_takeaway": "No source checking.",
+    "source_refs": [
+      {
+        "id": "anthropic-intro-claude",
+        "label": "Intro to Claude",
+        "url": "https://docs.anthropic.com/en/docs/intro-to-claude",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-module-claude-financial-analyst-practitioner",
+    "category": "Milford Claude Financial Analyst Practitioner",
+    "difficulty": "intermediate",
+    "front": "Why does Claude for Investment Analysts matter?",
+    "back": "Investment research needs speed, but uncontrolled AI can create false confidence and weak auditability.",
+    "explanation": "Analyst workflows should define source inputs, allowed outputs, review points, prompt versions and compliance boundaries.",
+    "quick_learning_takeaway": "Asking for buy/sell recommendations.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-pitch-agent",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Pitch Agent trained to do?",
+    "back": "Coordinate investment-banking style pitch production: collect company and market inputs, run comparable-company analysis, precedent transactions and LBO framing, then assemble a branded deck for human review.",
+    "explanation": "ELI10: It helps build the first version of a deal pitch deck, like a smart analyst who gathers numbers, checks comparable companies and drafts slides — but a senior person still reviews every page. Milford use: Better returns could come indirectly from faster identification of mispriced corporate actions, improved valuation discipline, and more consistent downside cases — not from letting the agent make investment decisions.",
+    "quick_learning_takeaway": "Use Pitch Agent for Comps, precedents, LBO → branded pitch deck, end to end. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Pitch Agent"
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Finance agents announcement"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-pitch-agent",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Pitch Agent",
+    "back": "comps, precedent transactions, LBO, EV/EBITDA, IRR, MOIC, sources and uses, debt schedule",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: LBO = Leveraged Buyout; EV = Enterprise Value; EBITDA = Earnings Before Interest, Taxes, Depreciation and Amortization; IRR = Internal Rate of Return; MOIC = Multiple on Invested Capital",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Pitch Agent"
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Finance agents announcement"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-meeting-prep-agent",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Meeting Prep Agent trained to do?",
+    "back": "Prepare structured meeting packs by summarising client/company background, prior interactions, open issues, market context and suggested questions.",
+    "explanation": "ELI10: It is like a meeting assistant that reads the folder before the meeting and gives you a cheat sheet of what matters and what to ask. Milford use: Better preparation improves the chance of asking differentiated questions, detecting thesis drift and avoiding shallow management meetings.",
+    "quick_learning_takeaway": "Use Meeting Prep Agent for Briefing pack before every client meeting. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Meeting Prep Agent"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-meeting-prep-agent",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Meeting Prep Agent",
+    "back": "meeting brief, stakeholder map, agenda, follow-up tracker, client context, question bank",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: CRM = Customer Relationship Management; KPI = Key Performance Indicator",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Meeting Prep Agent"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-market-researcher",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Market Researcher trained to do?",
+    "back": "Turn a sector, theme or market question into structured research: industry overview, competitive landscape, market drivers, peer set and potential idea shortlist.",
+    "explanation": "ELI10: Give it a topic like “data centres” or “GLP-1 impacts” and it builds a structured research map so you know where to dig deeper. Milford use: It can improve idea velocity and coverage breadth, but returns depend on validating the theme, valuation and timing better than the market.",
+    "quick_learning_takeaway": "Use Market Researcher for Sector or theme → industry overview, competitive landscape, peer comps, ideas shortlist. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Market Researcher"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-market-researcher",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Market Researcher",
+    "back": "TAM, market share, competitive moat, industry structure, Porter forces, peer comps, screening, thematic investing",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: TAM = Total Addressable Market; SAM = Serviceable Addressable Market; SOM = Serviceable Obtainable Market",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Market Researcher"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-earnings-reviewer",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Earnings Reviewer trained to do?",
+    "back": "Review earnings materials, identify key changes, update model assumptions and draft an earnings note for human review.",
+    "explanation": "ELI10: It reads the company’s results and call transcript, then says what changed, what matters and what questions the analyst should check. Milford use: Returns improve if the team reacts faster and more accurately to new information than the market, while avoiding overreaction to noise.",
+    "quick_learning_takeaway": "Use Earnings Reviewer for Earnings call + filings → model update → note draft. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Earnings Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-earnings-reviewer",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Earnings Reviewer",
+    "back": "EPS, guidance, revenue growth, margin, working capital, free cash flow, consensus estimates, earnings revision",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: EPS = Earnings Per Share; FCF = Free Cash Flow; YoY = Year over Year; QoQ = Quarter over Quarter",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Earnings Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-model-builder",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Model Builder trained to do?",
+    "back": "Build or update financial models using standard finance modelling workflows such as DCF, LBO, three-statement models and comparable-company analysis.",
+    "explanation": "ELI10: It helps build the spreadsheet skeleton and calculations, but someone who understands the business must check every assumption. Milford use: Better returns may come from faster, cleaner valuation work and more explicit sensitivity analysis; bad assumptions still destroy the usefulness.",
+    "quick_learning_takeaway": "Use Model Builder for DCF, LBO, 3-statement, comps — live in Excel. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Model Builder"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-model-builder",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Model Builder",
+    "back": "DCF, WACC, terminal value, free cash flow, working capital, debt schedule, forecast drivers, sensitivity analysis",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: DCF = Discounted Cash Flow; WACC = Weighted Average Cost of Capital; FCF = Free Cash Flow; NOPAT = Net Operating Profit After Tax",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Model Builder"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-valuation-reviewer",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Valuation Reviewer trained to do?",
+    "back": "Review GP valuation packages, apply valuation templates and stage reporting outputs for fund administration or investment review.",
+    "explanation": "ELI10: It checks valuation packs and helps organise the evidence, but humans still approve the official value. Milford use: It can improve valuation discipline and reduce reporting blind spots, which supports better capital allocation and risk control.",
+    "quick_learning_takeaway": "Use Valuation Reviewer for Ingests GP packages, runs valuation template, stages LP reporting. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Valuation Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-valuation-reviewer",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Valuation Reviewer",
+    "back": "GP package, LP reporting, NAV, fair value, valuation policy, mark-to-market, mark-to-model, valuation committee",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: GP = General Partner; LP = Limited Partner; NAV = Net Asset Value; IRR = Internal Rate of Return",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Valuation Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-gl-reconciler",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the GL Reconciler trained to do?",
+    "back": "Reconcile general ledger balances to source records, identify breaks, trace causes and route exceptions for review/sign-off.",
+    "explanation": "ELI10: It compares two sets of accounting numbers, finds what does not match and explains where to look. Milford use: This does not directly create alpha, but better operational data reduces decision errors and control risk.",
+    "quick_learning_takeaway": "Use GL Reconciler for Finds breaks, traces root cause, routes for sign-off. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: GL Reconciler"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-gl-reconciler",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind GL Reconciler",
+    "back": "general ledger, reconciliation, break, materiality, subledger, journal entry, variance analysis, sign-off",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: GL = General Ledger; JE = Journal Entry; TB = Trial Balance",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: GL Reconciler"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-month-end-closer",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Month-End Closer trained to do?",
+    "back": "Support finance close by preparing accruals, roll-forwards, reconciliations and variance commentary for human approval.",
+    "explanation": "ELI10: It helps the finance team close the books by organising what changed and what still needs review. Milford use: Not a stock-picking alpha tool; it improves operational reliability and decision data quality.",
+    "quick_learning_takeaway": "Use Month-End Closer for Accruals, roll-forwards, variance commentary. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Month-End Closer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-month-end-closer",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Month-End Closer",
+    "back": "accrual, roll-forward, variance commentary, close calendar, materiality, cut-off, expense recognition",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: MTD = Month to Date; YTD = Year to Date; P&L = Profit and Loss",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Month-End Closer"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-statement-auditor",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the Statement Auditor trained to do?",
+    "back": "Review investor or LP statements for consistency, tie-outs, formatting, calculation issues and missing disclosures before distribution.",
+    "explanation": "ELI10: It proof-checks investor statements before they go out, like a careful reviewer looking for mismatches and missing pieces. Milford use: This protects trust and reduces operational risk rather than creating direct market alpha.",
+    "quick_learning_takeaway": "Use Statement Auditor for Audits LP statements before distribution. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Statement Auditor"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-statement-auditor",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind Statement Auditor",
+    "back": "LP statement, capital account, NAV tie-out, distribution, contribution, audit trail, disclosure",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: LP = Limited Partner; NAV = Net Asset Value; IRR = Internal Rate of Return",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Statement Auditor"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-kyc-screener",
+    "category": "Financial Services Agent",
+    "difficulty": "beginner",
+    "front": "What is the KYC Screener trained to do?",
+    "back": "Parse onboarding documents, apply KYC rules, identify missing information and flag exceptions for compliance review.",
+    "explanation": "ELI10: It checks whether the onboarding file has the right documents and flags gaps for the compliance team. Milford use: This does not drive investment returns directly; it reduces compliance and operational risk that can damage client outcomes and trust.",
+    "quick_learning_takeaway": "Use KYC Screener for Parses onboarding docs, runs the rules engine, flags gaps. — but keep human review and source validation.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: KYC Screener"
+      }
+    ]
+  },
+  {
+    "id": "fc-agent-concepts-kyc-screener",
+    "category": "Financial Services Agent Concepts",
+    "difficulty": "intermediate",
+    "front": "Key concepts behind KYC Screener",
+    "back": "KYC, AML, beneficial owner, sanctions screening, onboarding, risk rating, document gap, rules engine",
+    "explanation": "These concepts are the business vocabulary you must understand before trusting or customising the agent. Important abbreviations: KYC = Know Your Customer; AML = Anti-Money Laundering; UBO = Ultimate Beneficial Owner; PEP = Politically Exposed Person",
+    "quick_learning_takeaway": "If you cannot explain the business concepts, you cannot safely judge the AI output.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: KYC Screener"
+      }
+    ]
+  }
+]

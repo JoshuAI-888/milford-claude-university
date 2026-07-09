@@ -1,0 +1,552 @@
+[
+  {
+    "id": "pitch-agent",
+    "name": "Pitch Agent",
+    "function_group": "Coverage & advisory",
+    "official_summary": "Comps, precedents, LBO → branded pitch deck, end to end.",
+    "trained_to_do": "Coordinate investment-banking style pitch production: collect company and market inputs, run comparable-company analysis, precedent transactions and LBO framing, then assemble a branded deck for human review.",
+    "can_do": [
+      "Comparable company analysis",
+      "Precedent transaction analysis",
+      "LBO scenario framing",
+      "Pitch deck drafting and QC",
+      "Use firm templates and formatting standards when provided"
+    ],
+    "cannot_do": [
+      "Approve a transaction",
+      "Provide client advice without human review",
+      "Guarantee deal success",
+      "Replace legal, tax or compliance sign-off"
+    ],
+    "concepts": [
+      "comps",
+      "precedent transactions",
+      "LBO",
+      "EV/EBITDA",
+      "IRR",
+      "MOIC",
+      "sources and uses",
+      "debt schedule",
+      "sensitivity analysis"
+    ],
+    "abbreviations": {
+      "LBO": "Leveraged Buyout",
+      "EV": "Enterprise Value",
+      "EBITDA": "Earnings Before Interest, Taxes, Depreciation and Amortization",
+      "IRR": "Internal Rate of Return",
+      "MOIC": "Multiple on Invested Capital"
+    },
+    "eli10": "It helps build the first version of a deal pitch deck, like a smart analyst who gathers numbers, checks comparable companies and drafts slides — but a senior person still reviews every page.",
+    "analyst_use": "Use it to accelerate first-pass pitch materials, market maps, valuation pages and sensitivity exhibits. The analyst still owns source validation, model assumptions and final messaging.",
+    "quant_use": "A quant can use it to standardise comparable-selection rules, backtest peer-set stability, or test valuation sensitivity assumptions across historical transactions.",
+    "pm_use": "A PM can use the output to understand transaction valuation, leverage risk and exit assumptions when assessing listed comparables, private-market signals or potential corporate actions.",
+    "milford_return_link": "Better returns could come indirectly from faster identification of mispriced corporate actions, improved valuation discipline, and more consistent downside cases — not from letting the agent make investment decisions.",
+    "milford_cautions": [
+      "Private market multiples may not map cleanly to listed equities.",
+      "Templates can create false precision.",
+      "Peer selection bias can dominate the result."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Pitch Agent"
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Finance agents announcement"
+      }
+    ]
+  },
+  {
+    "id": "meeting-prep-agent",
+    "name": "Meeting Prep Agent",
+    "function_group": "Coverage & advisory",
+    "official_summary": "Briefing pack before every client meeting.",
+    "trained_to_do": "Prepare structured meeting packs by summarising client/company background, prior interactions, open issues, market context and suggested questions.",
+    "can_do": [
+      "Create briefing notes",
+      "Summarise prior materials",
+      "Generate question lists",
+      "Identify open follow-ups",
+      "Prepare role-specific agendas"
+    ],
+    "cannot_do": [
+      "Represent the firm in a meeting",
+      "Make commitments to clients",
+      "Infer facts without evidence",
+      "Replace relationship-owner judgement"
+    ],
+    "concepts": [
+      "meeting brief",
+      "stakeholder map",
+      "agenda",
+      "follow-up tracker",
+      "client context",
+      "question bank"
+    ],
+    "abbreviations": {
+      "CRM": "Customer Relationship Management",
+      "KPI": "Key Performance Indicator"
+    },
+    "eli10": "It is like a meeting assistant that reads the folder before the meeting and gives you a cheat sheet of what matters and what to ask.",
+    "analyst_use": "Use it before company meetings to review thesis status, prior questions, KPIs, catalysts and unresolved risks.",
+    "quant_use": "A quant can use it to prepare model-review meetings, surface data-quality issues and list assumptions requiring business validation.",
+    "pm_use": "A PM can use it to prepare for management meetings, board interactions, research calls or investment committee discussions.",
+    "milford_return_link": "Better preparation improves the chance of asking differentiated questions, detecting thesis drift and avoiding shallow management meetings.",
+    "milford_cautions": [
+      "Briefs must separate sourced facts from suggested questions.",
+      "Do not let polished summaries replace original document review."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Meeting Prep Agent"
+      }
+    ]
+  },
+  {
+    "id": "market-researcher",
+    "name": "Market Researcher",
+    "function_group": "Research & modeling",
+    "official_summary": "Sector or theme → industry overview, competitive landscape, peer comps, ideas shortlist.",
+    "trained_to_do": "Turn a sector, theme or market question into structured research: industry overview, competitive landscape, market drivers, peer set and potential idea shortlist.",
+    "can_do": [
+      "Sector overviews",
+      "Competitive landscape mapping",
+      "Peer comparable lists",
+      "Theme research",
+      "Idea shortlisting",
+      "Source-linked research summaries"
+    ],
+    "cannot_do": [
+      "Guarantee that screened ideas outperform",
+      "Use proprietary data without permission",
+      "Replace analyst variant perception",
+      "Treat stale market data as live"
+    ],
+    "concepts": [
+      "TAM",
+      "market share",
+      "competitive moat",
+      "industry structure",
+      "Porter forces",
+      "peer comps",
+      "screening",
+      "thematic investing"
+    ],
+    "abbreviations": {
+      "TAM": "Total Addressable Market",
+      "SAM": "Serviceable Addressable Market",
+      "SOM": "Serviceable Obtainable Market"
+    },
+    "eli10": "Give it a topic like “data centres” or “GLP-1 impacts” and it builds a structured research map so you know where to dig deeper.",
+    "analyst_use": "Use it to get from blank page to research map: drivers, companies, risks, data needs and questions.",
+    "quant_use": "A quant can use the outputs as candidate themes or classification labels, then validate them with data rather than narrative.",
+    "pm_use": "A PM can use it to challenge whether a theme is investable, crowded, already priced in, or connected to existing exposures.",
+    "milford_return_link": "It can improve idea velocity and coverage breadth, but returns depend on validating the theme, valuation and timing better than the market.",
+    "milford_cautions": [
+      "Theme narratives can be seductive and over-owned.",
+      "Shortlists are starting points, not alpha.",
+      "Need date-stamped source validation."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Market Researcher"
+      }
+    ]
+  },
+  {
+    "id": "earnings-reviewer",
+    "name": "Earnings Reviewer",
+    "function_group": "Research & modeling",
+    "official_summary": "Earnings call + filings → model update → note draft.",
+    "trained_to_do": "Review earnings materials, identify key changes, update model assumptions and draft an earnings note for human review.",
+    "can_do": [
+      "Summarise earnings calls",
+      "Extract guidance and KPI changes",
+      "Compare actuals to estimates",
+      "Draft post-earnings notes",
+      "Highlight risks and catalysts"
+    ],
+    "cannot_do": [
+      "Publish research without review",
+      "Invent missing numbers",
+      "Guarantee interpretation is correct",
+      "Make final rating changes autonomously"
+    ],
+    "concepts": [
+      "EPS",
+      "guidance",
+      "revenue growth",
+      "margin",
+      "working capital",
+      "free cash flow",
+      "consensus estimates",
+      "earnings revision",
+      "surprise"
+    ],
+    "abbreviations": {
+      "EPS": "Earnings Per Share",
+      "FCF": "Free Cash Flow",
+      "YoY": "Year over Year",
+      "QoQ": "Quarter over Quarter"
+    },
+    "eli10": "It reads the company’s results and call transcript, then says what changed, what matters and what questions the analyst should check.",
+    "analyst_use": "Use it as the fastest path to a first-pass results note, KPI bridge and thesis-change checklist.",
+    "quant_use": "A quant can use it to extract event labels, earnings surprise features and guidance-change signals for systematic research.",
+    "pm_use": "A PM can use it to quickly triage whether results affect conviction, sizing, risk or catalyst timing.",
+    "milford_return_link": "Returns improve if the team reacts faster and more accurately to new information than the market, while avoiding overreaction to noise.",
+    "milford_cautions": [
+      "Transcripts can be nuanced; management tone is not data.",
+      "Consensus source and timestamp matter.",
+      "Do not overfit one quarter."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Earnings Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "model-builder",
+    "name": "Model Builder",
+    "function_group": "Research & modeling",
+    "official_summary": "DCF, LBO, 3-statement, comps — live in Excel.",
+    "trained_to_do": "Build or update financial models using standard finance modelling workflows such as DCF, LBO, three-statement models and comparable-company analysis.",
+    "can_do": [
+      "DCF scaffolding",
+      "Three-statement model population",
+      "Comparable-company analysis",
+      "LBO model setup",
+      "Excel formula auditing",
+      "Sensitivity tables"
+    ],
+    "cannot_do": [
+      "Guarantee model correctness",
+      "Choose final valuation without review",
+      "Use unavailable data",
+      "Bypass model audit and version control"
+    ],
+    "concepts": [
+      "DCF",
+      "WACC",
+      "terminal value",
+      "free cash flow",
+      "working capital",
+      "debt schedule",
+      "forecast drivers",
+      "sensitivity analysis"
+    ],
+    "abbreviations": {
+      "DCF": "Discounted Cash Flow",
+      "WACC": "Weighted Average Cost of Capital",
+      "FCF": "Free Cash Flow",
+      "NOPAT": "Net Operating Profit After Tax"
+    },
+    "eli10": "It helps build the spreadsheet skeleton and calculations, but someone who understands the business must check every assumption.",
+    "analyst_use": "Use it to accelerate model setup, standard formulas, sensitivity cases and audit checks.",
+    "quant_use": "A quant can use it to standardise valuation-factor extraction or test sensitivity of valuation outputs to assumptions.",
+    "pm_use": "A PM can use model outputs to compare upside/downside, valuation risk, scenario sensitivity and thesis fragility.",
+    "milford_return_link": "Better returns may come from faster, cleaner valuation work and more explicit sensitivity analysis; bad assumptions still destroy the usefulness.",
+    "milford_cautions": [
+      "Model elegance can hide bad assumptions.",
+      "Excel models require audit trails.",
+      "Terminal value often dominates DCF output."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Model Builder"
+      }
+    ]
+  },
+  {
+    "id": "valuation-reviewer",
+    "name": "Valuation Reviewer",
+    "function_group": "Fund admin & finance ops",
+    "official_summary": "Ingests GP packages, runs valuation template, stages LP reporting.",
+    "trained_to_do": "Review GP valuation packages, apply valuation templates and stage reporting outputs for fund administration or investment review.",
+    "can_do": [
+      "Ingest GP packages",
+      "Apply valuation review templates",
+      "Compare valuation methods",
+      "Flag missing support",
+      "Stage LP reporting drafts"
+    ],
+    "cannot_do": [
+      "Approve valuation marks",
+      "Override governance committee decisions",
+      "Replace independent valuation policy",
+      "Ignore missing documentation"
+    ],
+    "concepts": [
+      "GP package",
+      "LP reporting",
+      "NAV",
+      "fair value",
+      "valuation policy",
+      "mark-to-market",
+      "mark-to-model",
+      "valuation committee"
+    ],
+    "abbreviations": {
+      "GP": "General Partner",
+      "LP": "Limited Partner",
+      "NAV": "Net Asset Value",
+      "IRR": "Internal Rate of Return"
+    },
+    "eli10": "It checks valuation packs and helps organise the evidence, but humans still approve the official value.",
+    "analyst_use": "Use it to compare valuation support, detect missing evidence and summarise valuation changes.",
+    "quant_use": "A quant can use it to monitor valuation dispersion, stale marks, method drift and sensitivity to public comps.",
+    "pm_use": "A PM can use it to understand valuation risk, reporting consistency and portfolio mark sensitivity.",
+    "milford_return_link": "It can improve valuation discipline and reduce reporting blind spots, which supports better capital allocation and risk control.",
+    "milford_cautions": [
+      "Illiquid valuations are judgement-heavy.",
+      "Model marks can lag reality.",
+      "Governance process is non-negotiable."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Valuation Reviewer"
+      }
+    ]
+  },
+  {
+    "id": "gl-reconciler",
+    "name": "GL Reconciler",
+    "function_group": "Fund admin & finance ops",
+    "official_summary": "Finds breaks, traces root cause, routes for sign-off.",
+    "trained_to_do": "Reconcile general ledger balances to source records, identify breaks, trace causes and route exceptions for review/sign-off.",
+    "can_do": [
+      "Find reconciliation breaks",
+      "Trace variance drivers",
+      "Categorise exceptions",
+      "Draft resolution notes",
+      "Route issues for sign-off"
+    ],
+    "cannot_do": [
+      "Post ledger entries automatically",
+      "Approve accounting adjustments",
+      "Ignore materiality policy",
+      "Replace finance controls"
+    ],
+    "concepts": [
+      "general ledger",
+      "reconciliation",
+      "break",
+      "materiality",
+      "subledger",
+      "journal entry",
+      "variance analysis",
+      "sign-off"
+    ],
+    "abbreviations": {
+      "GL": "General Ledger",
+      "JE": "Journal Entry",
+      "TB": "Trial Balance"
+    },
+    "eli10": "It compares two sets of accounting numbers, finds what does not match and explains where to look.",
+    "analyst_use": "Less relevant to front-office stock selection, but useful for fund operations quality and data trust.",
+    "quant_use": "A quant/platform analyst can use break classifications to improve data-quality monitoring and exception analytics.",
+    "pm_use": "A PM benefits indirectly through cleaner NAV, exposure and reporting data.",
+    "milford_return_link": "This does not directly create alpha, but better operational data reduces decision errors and control risk.",
+    "milford_cautions": [
+      "Do not automate postings.",
+      "Exception routing and sign-off are mandatory.",
+      "Accounting policy matters."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: GL Reconciler"
+      }
+    ]
+  },
+  {
+    "id": "month-end-closer",
+    "name": "Month-End Closer",
+    "function_group": "Fund admin & finance ops",
+    "official_summary": "Accruals, roll-forwards, variance commentary.",
+    "trained_to_do": "Support finance close by preparing accruals, roll-forwards, reconciliations and variance commentary for human approval.",
+    "can_do": [
+      "Prepare close checklists",
+      "Draft variance commentary",
+      "Roll-forward schedules",
+      "Identify missing accrual support",
+      "Track close status"
+    ],
+    "cannot_do": [
+      "Approve financial statements",
+      "Post entries without authority",
+      "Override close policy",
+      "Suppress unexplained variances"
+    ],
+    "concepts": [
+      "accrual",
+      "roll-forward",
+      "variance commentary",
+      "close calendar",
+      "materiality",
+      "cut-off",
+      "expense recognition"
+    ],
+    "abbreviations": {
+      "MTD": "Month to Date",
+      "YTD": "Year to Date",
+      "P&L": "Profit and Loss"
+    },
+    "eli10": "It helps the finance team close the books by organising what changed and what still needs review.",
+    "analyst_use": "Front-office value is indirect: cleaner financial data and faster reporting improve trust in performance and exposure reporting.",
+    "quant_use": "Use exception history to build operational risk indicators and process bottleneck dashboards.",
+    "pm_use": "PMs benefit from timely, reliable performance/NAV reporting and fewer unexplained operational surprises.",
+    "milford_return_link": "Not a stock-picking alpha tool; it improves operational reliability and decision data quality.",
+    "milford_cautions": [
+      "Close is control-heavy.",
+      "Variance commentary must be evidence-based.",
+      "Approvals must remain human."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Month-End Closer"
+      }
+    ]
+  },
+  {
+    "id": "statement-auditor",
+    "name": "Statement Auditor",
+    "function_group": "Fund admin & finance ops",
+    "official_summary": "Audits LP statements before distribution.",
+    "trained_to_do": "Review investor or LP statements for consistency, tie-outs, formatting, calculation issues and missing disclosures before distribution.",
+    "can_do": [
+      "Statement tie-outs",
+      "Calculation checks",
+      "Disclosure consistency review",
+      "Formatting review",
+      "Exception list drafting"
+    ],
+    "cannot_do": [
+      "Certify audited financial statements",
+      "Replace external auditor review",
+      "Distribute statements without approval",
+      "Guarantee compliance"
+    ],
+    "concepts": [
+      "LP statement",
+      "capital account",
+      "NAV tie-out",
+      "distribution",
+      "contribution",
+      "audit trail",
+      "disclosure"
+    ],
+    "abbreviations": {
+      "LP": "Limited Partner",
+      "NAV": "Net Asset Value",
+      "IRR": "Internal Rate of Return"
+    },
+    "eli10": "It proof-checks investor statements before they go out, like a careful reviewer looking for mismatches and missing pieces.",
+    "analyst_use": "Indirect value through cleaner reporting and stronger evidence chains.",
+    "quant_use": "Can generate structured exception data for reporting-quality analytics.",
+    "pm_use": "Supports investor trust, operational resilience and fewer reporting errors.",
+    "milford_return_link": "This protects trust and reduces operational risk rather than creating direct market alpha.",
+    "milford_cautions": [
+      "Do not call it an external audit.",
+      "Approval and distribution authority must remain controlled."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Statement Auditor"
+      }
+    ]
+  },
+  {
+    "id": "kyc-screener",
+    "name": "KYC Screener",
+    "function_group": "Operations & onboarding",
+    "official_summary": "Parses onboarding docs, runs the rules engine, flags gaps.",
+    "trained_to_do": "Parse onboarding documents, apply KYC rules, identify missing information and flag exceptions for compliance review.",
+    "can_do": [
+      "Parse identity/onboarding documents",
+      "Run rule-grid checks",
+      "Flag missing documents",
+      "Draft exception summaries",
+      "Route cases for compliance review"
+    ],
+    "cannot_do": [
+      "Approve onboarding",
+      "Override AML/KYC policy",
+      "Make legal determinations",
+      "Ignore sanctions or risk flags"
+    ],
+    "concepts": [
+      "KYC",
+      "AML",
+      "beneficial owner",
+      "sanctions screening",
+      "onboarding",
+      "risk rating",
+      "document gap",
+      "rules engine"
+    ],
+    "abbreviations": {
+      "KYC": "Know Your Customer",
+      "AML": "Anti-Money Laundering",
+      "UBO": "Ultimate Beneficial Owner",
+      "PEP": "Politically Exposed Person"
+    },
+    "eli10": "It checks whether the onboarding file has the right documents and flags gaps for the compliance team.",
+    "analyst_use": "Not a direct investment research tool, but relevant for client/fund onboarding and operational integrity.",
+    "quant_use": "A quant/data analyst can use exception patterns to improve onboarding process analytics and risk scoring quality.",
+    "pm_use": "PM relevance is indirect: compliant onboarding and operational resilience protect the firm and clients.",
+    "milford_return_link": "This does not drive investment returns directly; it reduces compliance and operational risk that can damage client outcomes and trust.",
+    "milford_cautions": [
+      "KYC decisions are regulated and must be reviewed.",
+      "False negatives can be serious.",
+      "Document parsing quality must be measured."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: KYC Screener"
+      }
+    ]
+  }
+]

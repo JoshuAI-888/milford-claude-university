@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mcp-portfolio-exposure",
+    "title": "Design MCP Access for Portfolio Exposure",
+    "task": "Design permissioned Claude access to portfolio exposure data with audit trail and human review.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "earnings-research-agent",
+    "title": "Human-reviewed Earnings Research Agent",
+    "task": "Design a Claude workflow to summarise filings, extract KPIs, and produce analyst questions without creating investment advice.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "claude-agent-governance",
+    "title": "Claude Agent Governance Checklist",
+    "items": [
+      "Define business owner",
+      "Define technical owner",
+      "Define allowed data sources",
+      "Define allowed tools/MCP servers",
+      "Version prompts and skills",
+      "Require source citations",
+      "Log outputs and review decisions",
+      "Set release gates",
+      "Review failure modes"
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-claude-code-hooks",
+        "label": "Claude Code hooks",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "analyst-ai-review",
+    "title": "Analyst AI Review Checklist",
+    "items": [
+      "Verify numbers against sources",
+      "Check source date and authority",
+      "Separate fact from inference",
+      "Flag uncertainty",
+      "Reject unsupported recommendations",
+      "Document human judgement"
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  }
+]

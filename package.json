@@ -1,0 +1,1 @@
+{"name":"milford-ai-university-claude-cert-enhanced","version":"1.1.0","private":true,"scripts":{"serve":"python3 -m http.server 8080","validate":"python3 scripts/validate_content.py","check:sources":"python3 scripts/check_sources.py"}}

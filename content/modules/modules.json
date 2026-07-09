@@ -1,0 +1,189 @@
+[
+  {
+    "id": "agentic-architecture",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain_number": 1,
+    "title": "Agentic Architecture & Orchestration",
+    "eli10": "This domain teaches the practical building block behind agentic architecture & orchestration in simple terms.",
+    "plain_english": "How to design agent workflows, boundaries, autonomy, review points and failure handling.",
+    "technical_explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "why_it_matters": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "milford_example": "A Milford-style investment research assistant should cite sources, respect permissions, support human review, and avoid acting as an autonomous investment decision maker.",
+    "common_traps": [
+      "Treating a prompt as a production system.",
+      "Giving tools too much access too early.",
+      "Skipping source control and evaluation.",
+      "Confusing AI output quality with investment decision quality."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "tool-design-mcp",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain_number": 2,
+    "title": "Tool Design & MCP Integration",
+    "eli10": "This domain teaches the practical building block behind tool design & mcp integration in simple terms.",
+    "plain_english": "How Claude connects to tools, databases and APIs through MCP and tool-permission design.",
+    "technical_explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "why_it_matters": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "milford_example": "A Milford-style investment research assistant should cite sources, respect permissions, support human review, and avoid acting as an autonomous investment decision maker.",
+    "common_traps": [
+      "Treating a prompt as a production system.",
+      "Giving tools too much access too early.",
+      "Skipping source control and evaluation.",
+      "Confusing AI output quality with investment decision quality."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "claude-code-workflows",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain_number": 3,
+    "title": "Claude Code Configuration & Workflows",
+    "eli10": "This domain teaches the practical building block behind claude code configuration & workflows in simple terms.",
+    "plain_english": "How Claude Code reads codebases, edits files, runs commands and integrates with developer workflows.",
+    "technical_explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "why_it_matters": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "milford_example": "A Milford-style investment research assistant should cite sources, respect permissions, support human review, and avoid acting as an autonomous investment decision maker.",
+    "common_traps": [
+      "Treating a prompt as a production system.",
+      "Giving tools too much access too early.",
+      "Skipping source control and evaluation.",
+      "Confusing AI output quality with investment decision quality."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-overview",
+        "label": "Claude Code overview",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "prompt-structured-output",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain_number": 4,
+    "title": "Prompt Engineering & Structured Outputs",
+    "eli10": "This domain teaches the practical building block behind prompt engineering & structured outputs in simple terms.",
+    "plain_english": "How to create clear prompts, use examples, and improve output consistency with structured outputs.",
+    "technical_explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "why_it_matters": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "milford_example": "A Milford-style investment research assistant should cite sources, respect permissions, support human review, and avoid acting as an autonomous investment decision maker.",
+    "common_traps": [
+      "Treating a prompt as a production system.",
+      "Giving tools too much access too early.",
+      "Skipping source control and evaluation.",
+      "Confusing AI output quality with investment decision quality."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-prompt-engineering-overview",
+        "label": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "context-reliability",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain_number": 5,
+    "title": "Context Management, Memory & Reliability",
+    "eli10": "This domain teaches the practical building block behind context management, memory & reliability in simple terms.",
+    "plain_english": "How CLAUDE.md, memory, hooks, settings and review controls improve repeatability.",
+    "technical_explanation": "The technical goal is to design repeatable, auditable, tool-aware Claude workflows that can be source controlled, tested, reviewed and safely operated.",
+    "why_it_matters": "Without this domain, teams risk building impressive demos that cannot be governed, maintained or trusted in financial-services work.",
+    "milford_example": "A Milford-style investment research assistant should cite sources, respect permissions, support human review, and avoid acting as an autonomous investment decision maker.",
+    "common_traps": [
+      "Treating a prompt as a production system.",
+      "Giving tools too much access too early.",
+      "Skipping source control and evaluation.",
+      "Confusing AI output quality with investment decision quality."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "claude-business-practitioner",
+    "track": "Milford Claude Business Practitioner",
+    "domain_number": 1,
+    "title": "Claude for Business Users",
+    "eli10": "Claude helps you read, write, summarise, reason and organise work, but you still own the judgement.",
+    "plain_english": "This module explains Claude concepts for non-engineers: projects, files, prompts, review, source grounding and safe business use.",
+    "technical_explanation": "Business users should understand context boundaries, source quality, review controls, and when to escalate to platform teams.",
+    "why_it_matters": "Business adoption fails when users either underuse Claude or trust it too blindly.",
+    "milford_example": "An analyst can use Claude to summarise a company report, but must verify source citations and investment assumptions.",
+    "common_traps": [
+      "No source checking.",
+      "Prompting vague questions.",
+      "Treating polished writing as verified analysis."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-intro-claude",
+        "label": "Intro to Claude",
+        "url": "https://docs.anthropic.com/en/docs/intro-to-claude",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "claude-financial-analyst-practitioner",
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "domain_number": 1,
+    "title": "Claude for Investment Analysts",
+    "eli10": "Claude can speed up research preparation, but it does not replace investment judgement.",
+    "plain_english": "This module explains how to use Claude and Anthropic financial-services agents for research workflows, KPI extraction, document synthesis and thesis challenge.",
+    "technical_explanation": "Analyst workflows should define source inputs, allowed outputs, review points, prompt versions and compliance boundaries.",
+    "why_it_matters": "Investment research needs speed, but uncontrolled AI can create false confidence and weak auditability.",
+    "milford_example": "A Claude research workflow can summarise earnings, extract risk factors and draft questions for an investment committee pack.",
+    "common_traps": [
+      "Asking for buy/sell recommendations.",
+      "Using stale sources.",
+      "Ignoring uncertainty and evidence gaps."
+    ],
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  }
+]

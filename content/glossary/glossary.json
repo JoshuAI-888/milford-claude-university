@@ -1,0 +1,272 @@
+[
+  {
+    "id": "agentic-workflow",
+    "term": "Agentic workflow",
+    "category": "Claude / AI",
+    "short_definition": "A workflow where Claude uses instructions, context and tools to complete multi-step tasks with supervision.",
+    "expanded_explanation": "A workflow where Claude uses instructions, context and tools to complete multi-step tasks with supervision. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "mcp",
+    "term": "MCP",
+    "category": "Claude / AI",
+    "short_definition": "Model Context Protocol; an open standard for connecting Claude Code to external tools, databases and APIs.",
+    "expanded_explanation": "Model Context Protocol; an open standard for connecting Claude Code to external tools, databases and APIs. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "claude-md",
+    "term": "CLAUDE.md",
+    "category": "Claude Code",
+    "short_definition": "A repo or project instruction file that gives Claude persistent context at the start of sessions.",
+    "expanded_explanation": "A repo or project instruction file that gives Claude persistent context at the start of sessions. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "hook",
+    "term": "Hook",
+    "category": "Claude Code",
+    "short_definition": "A deterministic command or handler that runs at defined points in Claude Code's lifecycle.",
+    "expanded_explanation": "A deterministic command or handler that runs at defined points in Claude Code's lifecycle. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-hooks",
+        "label": "Claude Code hooks",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "permission",
+    "term": "Permission",
+    "category": "Claude Code",
+    "short_definition": "A control defining what Claude Code can access or execute in a project or environment.",
+    "expanded_explanation": "A control defining what Claude Code can access or execute in a project or environment. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "structured-output",
+    "term": "Structured output",
+    "category": "Prompt Engineering",
+    "short_definition": "A response format designed to conform to a schema, useful when applications need predictable data.",
+    "expanded_explanation": "A response format designed to conform to a schema, useful when applications need predictable data. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-structured-outputs",
+        "label": "Increase output consistency / Structured Outputs",
+        "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/increase-consistency",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "prompt-engineering",
+    "term": "Prompt engineering",
+    "category": "Prompt Engineering",
+    "short_definition": "The practice of shaping model inputs to improve task performance when prompting is the right lever.",
+    "expanded_explanation": "The practice of shaping model inputs to improve task performance when prompting is the right lever. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-prompt-engineering-overview",
+        "label": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "context-management",
+    "term": "Context management",
+    "category": "Claude / AI",
+    "short_definition": "The discipline of choosing what information Claude receives, where it lives, and how it is refreshed.",
+    "expanded_explanation": "The discipline of choosing what information Claude receives, where it lives, and how it is refreshed. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "managed-agent",
+    "term": "Managed Agent",
+    "category": "Claude / AI",
+    "short_definition": "A cloud-hosted agent deployment pattern with managed harness/infrastructure for production agent workflows.",
+    "expanded_explanation": "A cloud-hosted agent deployment pattern with managed harness/infrastructure for production agent workflows. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-blog",
+        "label": "Claude Managed Agents announcement",
+        "url": "https://claude.com/blog/claude-managed-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "claude-code",
+    "term": "Claude Code",
+    "category": "Claude Code",
+    "short_definition": "Anthropic's agentic coding tool that reads codebases, edits files, runs commands and integrates with development tools.",
+    "expanded_explanation": "Anthropic's agentic coding tool that reads codebases, edits files, runs commands and integrates with development tools. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-overview",
+        "label": "Claude Code overview",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "alpha",
+    "term": "Alpha",
+    "category": "Investment",
+    "short_definition": "Return beyond what market beta, factor exposure or modelled risk would explain.",
+    "expanded_explanation": "Return beyond what market beta, factor exposure or modelled risk would explain. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "sharpe-ratio",
+    "term": "Sharpe Ratio",
+    "category": "Investment Formula",
+    "short_definition": "Excess return divided by portfolio volatility; a simplified risk-adjusted return measure.",
+    "expanded_explanation": "Excess return divided by portfolio volatility; a simplified risk-adjusted return measure. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "tracking-error",
+    "term": "Tracking Error",
+    "category": "Investment Formula",
+    "short_definition": "Volatility of active return relative to a benchmark.",
+    "expanded_explanation": "Volatility of active return relative to a benchmark. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "information-ratio",
+    "term": "Information Ratio",
+    "category": "Investment Formula",
+    "short_definition": "Active return divided by tracking error.",
+    "expanded_explanation": "Active return divided by tracking error. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "expected-credit-loss",
+    "term": "Expected Credit Loss",
+    "category": "Investment Formula",
+    "short_definition": "Credit loss estimate calculated as PD × LGD × EAD.",
+    "expanded_explanation": "Credit loss estimate calculated as PD × LGD × EAD. The important learning point is knowing when the term is operationally useful and when it can create false confidence.",
+    "why_it_matters": "This term is required for interpreting Claude architecture, AI governance, investment analysis or portfolio-risk discussions.",
+    "analyst_use": "Use this concept to structure better questions, workflows, controls and investment analysis.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  }
+]

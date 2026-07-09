@@ -1,0 +1,893 @@
+[
+  {
+    "id": "cert-0001",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Agentic Architecture & Orchestration",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is the safest way to think about an agentic workflow in financial services?",
+    "options": [
+      "A prompt that gives final investment decisions",
+      "A supervised workflow using instructions, context and tools with explicit review points",
+      "A replacement for governance",
+      "A way to bypass source control"
+    ],
+    "correct_answer": 1,
+    "why_correct": "This is right because enterprise agent workflows need boundaries, tool controls, review points and operational discipline. Anthropic's managed-agent material frames agents as infrastructure/harness patterns, not as unchecked decision makers.",
+    "correct_explanation": "This is right because enterprise agent workflows need boundaries, tool controls, review points and operational discipline. Anthropic's managed-agent material frames agents as infrastructure/harness patterns, not as unchecked decision makers.",
+    "wrong_explanations": [
+      "Wrong: that crosses into delegated investment authority and ignores human accountability.",
+      "Correct.",
+      "Wrong: agentic systems increase the need for governance, not reduce it.",
+      "Wrong: source control is essential for reproducibility and review."
+    ],
+    "quick_learning_takeaway": "Agentic does not mean uncontrolled. It means workflow plus tools plus governance.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-managed-agents-blog",
+        "label": "Claude Managed Agents announcement",
+        "url": "https://claude.com/blog/claude-managed-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0002",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Tool Design & MCP Integration",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "When should you consider connecting Claude Code to an external system through MCP?",
+    "options": [
+      "When you repeatedly copy data from that system into chat",
+      "When you want Claude to ignore permissions",
+      "Only when building live trading systems",
+      "Never; MCP is unrelated to tools"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's MCP documentation explains that MCP servers help Claude Code access tools, databases and APIs when users otherwise copy information from external systems into chat.",
+    "correct_explanation": "This is right because Anthropic's MCP documentation explains that MCP servers help Claude Code access tools, databases and APIs when users otherwise copy information from external systems into chat.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: MCP integration must respect permissions and governance.",
+      "Wrong: MCP is broader than trading and should not imply automated trading.",
+      "Wrong: MCP is specifically about connecting AI systems to tools and data sources."
+    ],
+    "quick_learning_takeaway": "Use MCP to reduce manual copying, but design permissions and auditability first.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0003",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Claude Code Configuration & Workflows",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "Which statement best matches the official Claude Code overview?",
+    "options": [
+      "Claude Code reads codebases, edits files, runs commands and integrates with development tools",
+      "Claude Code is only a chatbot with no file access",
+      "Claude Code guarantees production-safe code without tests",
+      "Claude Code replaces Git and pull requests"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's overview describes Claude Code as an agentic coding tool that reads your codebase, edits files, runs commands and integrates with development tools.",
+    "correct_explanation": "This is right because Anthropic's overview describes Claude Code as an agentic coding tool that reads your codebase, edits files, runs commands and integrates with development tools.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the official overview explicitly describes codebase, file and command capabilities.",
+      "Wrong: tests and human review remain necessary.",
+      "Wrong: Git and PR workflows remain the control layer."
+    ],
+    "quick_learning_takeaway": "Claude Code is powerful inside a repo, so constrain it with AGENTS/CLAUDE docs, tests and review.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-overview",
+        "label": "Claude Code overview",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0004",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Claude Code Configuration & Workflows",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What belongs in team-shared Claude Code settings rather than local personal overrides?",
+    "options": [
+      "Team permissions, hooks and MCP servers",
+      "Your private experimental prompt scratchpad only",
+      "Machine-specific paths that break on other laptops",
+      "Nothing; teams should not standardise settings"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's settings guidance describes project/team scope as suitable for team-shared permissions, hooks, MCP servers and standardised tooling.",
+    "correct_explanation": "This is right because Anthropic's settings guidance describes project/team scope as suitable for team-shared permissions, hooks, MCP servers and standardised tooling.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: personal scratchpads are better as local/private context.",
+      "Wrong: machine-specific settings belong in local scope, not team-shared config.",
+      "Wrong: teams benefit from standardised controls."
+    ],
+    "quick_learning_takeaway": "Put shared controls in project scope; keep machine-specific preferences local.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0005",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Context Management, Memory & Reliability",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is the role of CLAUDE.md or repo memory files?",
+    "options": [
+      "Provide persistent project instructions and context",
+      "Guarantee the model can never make mistakes",
+      "Replace source control",
+      "Store client secrets for convenience"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's memory documentation explains that project memory files provide persistent context and instructions across sessions.",
+    "correct_explanation": "This is right because Anthropic's memory documentation explains that project memory files provide persistent context and instructions across sessions.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: memory improves context but does not guarantee correctness.",
+      "Wrong: source control still governs changes and history.",
+      "Wrong: secrets should not be placed in prompt/memory files."
+    ],
+    "quick_learning_takeaway": "Repository context helps consistency, but it is not a security or correctness guarantee.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-memory",
+        "label": "How Claude remembers your project",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/memory",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0006",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Context Management, Memory & Reliability",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "Why use hooks in a Claude Code workflow?",
+    "options": [
+      "To enforce deterministic actions at defined lifecycle points",
+      "To make judgement calls that require human context",
+      "To hide failed tests from reviewers",
+      "To avoid writing project rules"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's hooks guide describes hooks as deterministic commands that run at specific Claude Code lifecycle points.",
+    "correct_explanation": "This is right because Anthropic's hooks guide describes hooks as deterministic commands that run at specific Claude Code lifecycle points.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: human judgement should not be hidden inside deterministic hooks.",
+      "Wrong: hooks should increase visibility, not hide failures.",
+      "Wrong: hooks complement project rules; they do not remove the need for them."
+    ],
+    "quick_learning_takeaway": "Use hooks for deterministic guardrails; use humans for judgement.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-hooks",
+        "label": "Claude Code hooks",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/hooks-guide",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0007",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Prompt Engineering & Structured Outputs",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "When an application requires valid JSON matching a schema, what is the stronger approach?",
+    "options": [
+      "Use Structured Outputs where supported",
+      "Ask politely in plain English only",
+      "Accept any answer and clean it manually",
+      "Tell the user to retry until it works"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's consistency guidance says Structured Outputs are designed for schema compliance when valid JSON is required.",
+    "correct_explanation": "This is right because Anthropic's consistency guidance says Structured Outputs are designed for schema compliance when valid JSON is required.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: polite prompting alone is weaker than schema-constrained output.",
+      "Wrong: manual cleanup is brittle and hard to govern.",
+      "Wrong: retry loops do not solve structural reliability."
+    ],
+    "quick_learning_takeaway": "For applications, prefer schema-level controls over wishful prompting.",
+    "source_refs": [
+      {
+        "id": "anthropic-structured-outputs",
+        "label": "Increase output consistency / Structured Outputs",
+        "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/increase-consistency",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0008",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Prompt Engineering & Structured Outputs",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is a good first principle of prompt engineering?",
+    "options": [
+      "Be clear about the task, context, desired output and constraints",
+      "Use vague requests and hope the model infers everything",
+      "Hide success criteria",
+      "Use acronyms without explanation"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Anthropic's prompting guidance emphasises clarity, examples, structure and task-specific instructions.",
+    "correct_explanation": "This is right because Anthropic's prompting guidance emphasises clarity, examples, structure and task-specific instructions.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: vague prompts produce vague outputs.",
+      "Wrong: success criteria improve output quality.",
+      "Wrong: unexplained acronyms create ambiguity."
+    ],
+    "quick_learning_takeaway": "Good prompts reduce ambiguity; they do not replace verification.",
+    "source_refs": [
+      {
+        "id": "anthropic-prompting-best-practices",
+        "label": "Prompting best practices",
+        "url": "https://docs.anthropic.com/claude/prompt-library",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-prompt-engineering-overview",
+        "label": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0009",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Claude Financial Services",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is the safest use of Anthropic's financial-services agent templates?",
+    "options": [
+      "Human-reviewed research and workflow acceleration",
+      "Autonomous trading and client advice",
+      "Guaranteed alpha generation",
+      "Replacing portfolio managers"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because the financial-services repo and announcement frame templates as workflow and research-support assets. In an investment-management setting, outputs must remain human reviewed.",
+    "correct_explanation": "This is right because the financial-services repo and announcement frame templates as workflow and research-support assets. In an investment-management setting, outputs must remain human reviewed.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: autonomous trading/client advice introduces regulatory and governance issues.",
+      "Wrong: no template guarantees alpha.",
+      "Wrong: AI tools support PMs; they do not replace accountable decision makers."
+    ],
+    "quick_learning_takeaway": "Use finance agents to accelerate evidence work, not to delegate judgement.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0010",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Managed Agents",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is the key enterprise weakness of treating a prompt as a production agent?",
+    "options": [
+      "It lacks lifecycle controls, monitoring, tool governance and release discipline",
+      "It becomes cheaper automatically",
+      "It always improves compliance",
+      "It removes the need for evaluation"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because managed agent architecture is about the harness around the model: orchestration, state, tools, monitoring and deployment lifecycle.",
+    "correct_explanation": "This is right because managed agent architecture is about the harness around the model: orchestration, state, tools, monitoring and deployment lifecycle.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: cost depends on usage and architecture.",
+      "Wrong: compliance requires controls; prompts alone do not create compliance.",
+      "Wrong: evaluation becomes more important in production."
+    ],
+    "quick_learning_takeaway": "A production agent is a governed system, not just a clever prompt.",
+    "source_refs": [
+      {
+        "id": "anthropic-managed-agents-blog",
+        "label": "Claude Managed Agents announcement",
+        "url": "https://claude.com/blog/claude-managed-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-managed-agents-engineering",
+        "label": "Scaling Managed Agents engineering write-up",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "quality": "Official Anthropic engineering source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0011",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Investment Analyst Practitioner",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "If Claude summarises an earnings call, what must the analyst do before using it in an investment memo?",
+    "options": [
+      "Verify source citations, numbers, assumptions and missing context",
+      "Assume the summary is correct because it sounds polished",
+      "Delete uncertainty to make the memo stronger",
+      "Ask Claude for a buy/sell recommendation and paste it"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because AI-generated research support must be checked against authorised, current source material and analyst judgement.",
+    "correct_explanation": "This is right because AI-generated research support must be checked against authorised, current source material and analyst judgement.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: polished language is not evidence.",
+      "Wrong: uncertainty is part of honest research.",
+      "Wrong: buy/sell recommendations require accountable investment process and governance."
+    ],
+    "quick_learning_takeaway": "Speed is useful only if the evidence trail survives review.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "milford-about-us",
+        "label": "Milford About Us",
+        "url": "https://milfordasset.com/about-us",
+        "quality": "Official Milford public source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0012",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Investment Formula",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "Expected Credit Loss is calculated as:",
+    "options": [
+      "PD × LGD × EAD",
+      "Rf + β × (Rm - Rf)",
+      "EPS / Price",
+      "Active Return / Tracking Error"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Expected Credit Loss combines Probability of Default, Loss Given Default and Exposure at Default.",
+    "correct_explanation": "This is right because Expected Credit Loss combines Probability of Default, Loss Given Default and Exposure at Default.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: that is CAPM expected return.",
+      "Wrong: that is earnings yield.",
+      "Wrong: that is Information Ratio."
+    ],
+    "quick_learning_takeaway": "Always expand formula acronyms before using them analytically.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0013",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Investment Formula",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "What is the biggest limitation of Sharpe Ratio in fragile strategies?",
+    "options": [
+      "It can understate tail risk, liquidity risk and non-normal return distributions",
+      "It never uses volatility",
+      "It guarantees future performance",
+      "It only applies to private equity"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because Sharpe Ratio reduces risk to volatility and can miss skew, drawdown, liquidity and tail-event behaviour.",
+    "correct_explanation": "This is right because Sharpe Ratio reduces risk to volatility and can miss skew, drawdown, liquidity and tail-event behaviour.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: volatility is central to the formula.",
+      "Wrong: no historical metric guarantees future performance.",
+      "Wrong: Sharpe is used broadly, though with limitations."
+    ],
+    "quick_learning_takeaway": "Risk-adjusted metrics are useful, but they are not a substitute for stress testing.",
+    "source_refs": [
+      {
+        "id": "sec-investor",
+        "label": "SEC Investor.gov",
+        "url": "https://www.investor.gov/",
+        "quality": "Regulator / official investor education",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0014",
+    "track": "Milford Claude Architect / Platform Lead",
+    "domain": "Tool Design & MCP Integration",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "A team wants Claude to access portfolio exposure data. What should be designed first?",
+    "options": [
+      "Permission model, data scope, audit trail and human review workflow",
+      "A broad unrestricted MCP server",
+      "A prompt asking Claude to be careful",
+      "A spreadsheet export copied manually forever"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because tool access creates operational and data-risk implications. MCP can connect systems, but permissions, scope and auditability must be designed before broad access.",
+    "correct_explanation": "This is right because tool access creates operational and data-risk implications. MCP can connect systems, but permissions, scope and auditability must be designed before broad access.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: unrestricted tool access is unsafe.",
+      "Wrong: prompting alone is not an access-control model.",
+      "Wrong: manual copying may be acceptable temporarily but does not scale or govern well."
+    ],
+    "quick_learning_takeaway": "Design access and auditability before connecting sensitive tools.",
+    "source_refs": [
+      {
+        "id": "anthropic-claude-code-mcp",
+        "label": "Connect Claude Code to tools via MCP",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "anthropic-claude-code-settings",
+        "label": "Claude Code settings",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/settings",
+        "quality": "Official Anthropic documentation",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-0015",
+    "track": "Milford Claude Financial Analyst Practitioner",
+    "domain": "Claude Financial Services",
+    "difficulty": "certification",
+    "persona_relevance": "Josh / Milford AI enablement / investment team",
+    "question": "Which control best prevents an AI research assistant from becoming an unmanaged advice engine?",
+    "options": [
+      "Explicit output boundaries, source citations, human review and no autonomous trade/client recommendation",
+      "A nicer UI",
+      "More flashcards",
+      "Removing all logs"
+    ],
+    "correct_answer": 0,
+    "why_correct": "This is right because the core control is process design: define what outputs are allowed, require evidence, keep humans accountable and retain review traces.",
+    "correct_explanation": "This is right because the core control is process design: define what outputs are allowed, require evidence, keep humans accountable and retain review traces.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: UI quality does not create governance.",
+      "Wrong: training helps but does not replace controls.",
+      "Wrong: logs support review and auditability."
+    ],
+    "quick_learning_takeaway": "Governance is a workflow property, not a visual-design property.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      },
+      {
+        "id": "milford-about-us",
+        "label": "Milford About Us",
+        "url": "https://milfordasset.com/about-us",
+        "quality": "Official Milford public source",
+        "relevant_section": "Read the official source for the detail behind this explanation."
+      }
+    ]
+  },
+  {
+    "id": "cert-agent-pitch-agent",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Pitch Agent?",
+    "options": [
+      "Comps, precedents, LBO → branded pitch deck, end to end.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Pitch Agent as: Comps, precedents, LBO → branded pitch deck, end to end. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Pitch Agent as: Comps, precedents, LBO → branded pitch deck, end to end. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Pitch Agent is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Pitch Agent"
+      },
+      {
+        "id": "anthropic-finance-agents-announcement",
+        "label": "Agents for financial services",
+        "url": "https://www.anthropic.com/news/finance-agents",
+        "quality": "Official Anthropic announcement",
+        "relevant_section": "Finance agents announcement"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-meeting-prep-agent",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Meeting Prep Agent?",
+    "options": [
+      "Briefing pack before every client meeting.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Meeting Prep Agent as: Briefing pack before every client meeting. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Meeting Prep Agent as: Briefing pack before every client meeting. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Meeting Prep Agent is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Meeting Prep Agent"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-market-researcher",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Market Researcher?",
+    "options": [
+      "Sector or theme → industry overview, competitive landscape, peer comps, ideas shortlist.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Market Researcher as: Sector or theme → industry overview, competitive landscape, peer comps, ideas shortlist. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Market Researcher as: Sector or theme → industry overview, competitive landscape, peer comps, ideas shortlist. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Market Researcher is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Market Researcher"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-earnings-reviewer",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Earnings Reviewer?",
+    "options": [
+      "Earnings call + filings → model update → note draft.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Earnings Reviewer as: Earnings call + filings → model update → note draft. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Earnings Reviewer as: Earnings call + filings → model update → note draft. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Earnings Reviewer is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Earnings Reviewer"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-model-builder",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Model Builder?",
+    "options": [
+      "DCF, LBO, 3-statement, comps — live in Excel.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Model Builder as: DCF, LBO, 3-statement, comps — live in Excel. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Model Builder as: DCF, LBO, 3-statement, comps — live in Excel. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Model Builder is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Model Builder"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-valuation-reviewer",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Valuation Reviewer?",
+    "options": [
+      "Ingests GP packages, runs valuation template, stages LP reporting.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Valuation Reviewer as: Ingests GP packages, runs valuation template, stages LP reporting. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Valuation Reviewer as: Ingests GP packages, runs valuation template, stages LP reporting. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Valuation Reviewer is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Valuation Reviewer"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-gl-reconciler",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the GL Reconciler?",
+    "options": [
+      "Finds breaks, traces root cause, routes for sign-off.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes GL Reconciler as: Finds breaks, traces root cause, routes for sign-off. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes GL Reconciler as: Finds breaks, traces root cause, routes for sign-off. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "GL Reconciler is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: GL Reconciler"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-month-end-closer",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Month-End Closer?",
+    "options": [
+      "Accruals, roll-forwards, variance commentary.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Month-End Closer as: Accruals, roll-forwards, variance commentary. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Month-End Closer as: Accruals, roll-forwards, variance commentary. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Month-End Closer is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Month-End Closer"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-statement-auditor",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the Statement Auditor?",
+    "options": [
+      "Audits LP statements before distribution.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes Statement Auditor as: Audits LP statements before distribution. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes Statement Auditor as: Audits LP statements before distribution. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "Statement Auditor is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: Statement Auditor"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  },
+  {
+    "id": "cert-agent-kyc-screener",
+    "domain": "Financial Services Agents",
+    "category": "Financial Services Agents",
+    "difficulty": "beginner",
+    "persona_relevance": "Josh / Analyst / PM / Platform Lead",
+    "question": "What is the best first-use case for the KYC Screener?",
+    "options": [
+      "Parses onboarding docs, runs the rules engine, flags gaps.",
+      "Autonomously make investment decisions",
+      "Bypass compliance review",
+      "Guarantee excess returns"
+    ],
+    "correct_answer": 0,
+    "why_correct": "Correct. Anthropic describes KYC Screener as: Parses onboarding docs, runs the rules engine, flags gaps. The safe enterprise interpretation is workflow acceleration with human review.",
+    "correct_explanation": "Correct. Anthropic describes KYC Screener as: Parses onboarding docs, runs the rules engine, flags gaps. The safe enterprise interpretation is workflow acceleration with human review.",
+    "wrong_explanations": [
+      "Correct.",
+      "Wrong: the repo disclaimer says agents draft analyst work product for review; they do not make investment recommendations or execute transactions.",
+      "Wrong: financial-services workflows require stronger compliance and human sign-off, not bypass.",
+      "Wrong: no agent can guarantee alpha or better returns. It can improve process quality, coverage, speed and discipline."
+    ],
+    "quick_learning_takeaway": "KYC Screener is useful when you constrain it to its workflow and review its output like analyst work product.",
+    "source_refs": [
+      {
+        "id": "anthropic-financial-services-repo",
+        "label": "Anthropic financial-services GitHub repository",
+        "url": "https://github.com/anthropics/financial-services",
+        "quality": "Official Anthropic repository",
+        "relevant_section": "Agents table: KYC Screener"
+      }
+    ],
+    "track": "Milford Claude Financial Analyst Practitioner"
+  }
+]

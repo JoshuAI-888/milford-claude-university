@@ -1,0 +1,70 @@
+{
+  "tracks": [
+    {
+      "id": "milford-claude-business-practitioner",
+      "title": "Milford Claude Business Practitioner",
+      "description": "For non-engineers and investment professionals learning safe Claude use.",
+      "domains": [
+        "Claude basics",
+        "Prompting",
+        "Projects/context",
+        "Source checking",
+        "Human review"
+      ],
+      "pass_mark": 0.8,
+      "question_pool": "certification_questions.json"
+    },
+    {
+      "id": "milford-claude-financial-analyst-practitioner",
+      "title": "Milford Claude Financial Analyst Practitioner",
+      "description": "For analysts using Claude to support research, synthesis and investment committee preparation.",
+      "domains": [
+        "Claude Financial Services",
+        "Evidence handling",
+        "Investment formulas",
+        "Scenario analysis",
+        "Research governance"
+      ],
+      "pass_mark": 0.85,
+      "question_pool": "certification_questions.json"
+    },
+    {
+      "id": "milford-claude-architect-platform-lead",
+      "title": "Milford Claude Architect / Platform Lead",
+      "description": "For architecture, platform and enterprise deployment fluency.",
+      "domains": [
+        "Agentic Architecture & Orchestration",
+        "Tool Design & MCP Integration",
+        "Claude Code Configuration & Workflows",
+        "Prompt Engineering & Structured Outputs",
+        "Context Management, Memory & Reliability"
+      ],
+      "pass_mark": 0.9,
+      "question_pool": "certification_questions.json"
+    }
+  ],
+  "exam_modes": [
+    {
+      "id": "diagnostic",
+      "title": "Diagnostic Test",
+      "question_count": 10,
+      "time_minutes": 0,
+      "purpose": "Find weak areas quickly."
+    },
+    {
+      "id": "mock-short",
+      "title": "Short Mock Exam",
+      "question_count": 20,
+      "time_minutes": 40,
+      "purpose": "Certification-style practice."
+    },
+    {
+      "id": "mock-full",
+      "title": "Full Mock Exam",
+      "question_count": 60,
+      "time_minutes": 120,
+      "purpose": "Long-form exam simulation when the pool is expanded."
+    }
+  ],
+  "structure_note": "The certification structure is inspired by public third-party study-guide patterns, but question content is original and grounded in official Anthropic documentation."
+}
